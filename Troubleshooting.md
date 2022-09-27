@@ -1,1 +1,1 @@
-[PIP 3 not working](C:\Users\CM8817\AppData\Local\Programs\Python\Python310\Scripts)
+[PIP 3 not working](https://www.youtube.com/watch?v=dj5oOPaeIqI)
