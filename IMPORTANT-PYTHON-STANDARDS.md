@@ -1,1 +1,1 @@
-## Defining The **__main__** Function
+## Defining The Main Function
