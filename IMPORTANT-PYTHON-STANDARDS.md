@@ -5,4 +5,4 @@ if __name__ == "__main__":
 ```
 
 Resources
-- [Python Tutorial: if __name__ == '__main__'](https://www.youtube.com/watch?v=sugvnHA7ElY&t=132s)
+- [Why you should ALWAYS use `if __name__ == "__main__"`](https://www.youtube.com/watch?v=2JaLQf9JmTA)
