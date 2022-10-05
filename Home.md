@@ -3,5 +3,3 @@ CVDEV.py is a python repository specifically for teaching **SECURE** Python soft
 
 ### 1. Initiation (*Inspiration*)
 
-| 1. Initiation (*Inspiration*)|
-| ---------------------------- |
