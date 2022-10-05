@@ -1,4 +1,4 @@
-# [[ Home ]]
+## [[ Home ]]
 
-# 1. Initiation (*Inspiration*)
+## 1. Initiation (*Inspiration*)
 ## [a] [[ Creating A Development Plan ]]
