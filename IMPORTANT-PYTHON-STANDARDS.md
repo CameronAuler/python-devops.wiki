@@ -6,4 +6,4 @@ if __name__ == "__main__":
 ```
 
 Resources
-- [Why You Should Use Python if __name__ == "__main__"](https://www.youtube.com/watch?v=l3aRTwWanOE)
+- [Why You Should Use Python `if __name__ == "__main__`"](https://www.youtube.com/watch?v=l3aRTwWanOE)
