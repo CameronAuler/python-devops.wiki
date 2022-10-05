@@ -6,6 +6,7 @@
 - [ ] [[ Creating A Development Plan ]]
 
 # 2. Research and Design
+- [ ] [[ Making A Python Package ]]
 
 # 3. Development
 - [ ] [[ IMPORTANT PYTHON STANDARDS ]]
