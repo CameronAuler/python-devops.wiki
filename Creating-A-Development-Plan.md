@@ -1,2 +1,2 @@
 ## I. Define The User Interface
-When defining the user interface it is important to also define exactly how the user will be interacting with your software. 
+To define the user interface you must select the platform that users will use to interact with your software. These platforms can include CLIs, web interfaces, applications, etc. It is also important to define exactly how users will be interacting with your software. This included commands that CLIs utilize to accept user input, interactive elements on web pages and applications, or any other interactive method for user interaction. These interactive elements must be clearly defined in terms of their function within the software and how it benefits the user's overall experience when interacting with your software.
