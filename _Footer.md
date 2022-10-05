@@ -1,1 +1,1 @@
-Follow The [PIP 8](https://peps.python.org/pep-0008/) code format guidlines.
+Follow The [PEP 8](https://peps.python.org/pep-0008/) code format guidelines.
