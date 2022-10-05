@@ -13,3 +13,6 @@
 # 3. Development
 - [ ] [[ IMPORTANT PYTHON STANDARDS ]]
 - [ ] [[ Skeleton Draft ]]
+
+# 4. Software Compilation
+- [ ] [[ Exporting Python To Executable Files ]]
