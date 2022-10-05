@@ -4,4 +4,4 @@ When a Python project is run, each file has a dunder(*aka. magic*) functional ca
 if __name__ == "__main__":
     main()
 ```
-[*Why You Should Use Python *`if __name__ == "__main__"`](https://www.youtube.com/watch?v=l3aRTwWanOE)
+[*Why You Should Use Python * `if __name__ == "__main__"`](https://www.youtube.com/watch?v=l3aRTwWanOE)
