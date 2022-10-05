@@ -1,3 +1,3 @@
 [[ Home ]]
 
-## [+] I. Initiation (*Inspiration*)
+## 1. Initiation (*Inspiration*)
