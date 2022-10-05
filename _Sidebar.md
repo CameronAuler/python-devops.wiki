@@ -1,6 +1,6 @@
 # [[ Home ]]
 
 # 1. Initiation
-*Rationalization of project end goals.*
+*Rationalization of the project's end goals.*
 - [a] [[ Inspiration ]]
-- [a] [[ Creating A Development Plan ]]
+- [b] [[ Creating A Development Plan ]]
