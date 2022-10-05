@@ -1,0 +1,1 @@
+Inspiration comes from many sources. It can come in the form of a paycheck, a problem or shortcoming with our modern digital infrastructure, or problems or potential innovations that people run into on the internet, etc. 
