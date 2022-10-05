@@ -1,0 +1,1 @@
+[This Is Why Python Data Classes Are Awesome](https://www.youtube.com/watch?v=CvQ7e6yUtnw&t=130s)
