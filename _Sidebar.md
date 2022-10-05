@@ -7,6 +7,7 @@
 
 # 2. Research and Design
 - [ ] [[ Making A Python Package ]]
+- [ ] [[ Classes and Data Classes ]]
 
 # 3. Development
 - [ ] [[ IMPORTANT PYTHON STANDARDS ]]
