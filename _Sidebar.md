@@ -1,5 +1,9 @@
 # [[ Home ]]
 
+# Advanced Python
+- [[ Enums ]]
+
+
 # 1. Initiation
 *Rationalization of the project's end goals.*
 - [ ] [[ Inspiration ]]
