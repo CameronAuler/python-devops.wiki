@@ -3,6 +3,7 @@
 # Advanced Python
 - [[ Python From the Start ]]
 - [[ Enums ]]
+- [[ Directory Traversal ]]
 
 ***
 
