@@ -5,3 +5,5 @@ if __name__ == "__main__":
     main()
 ```
 [*Why You Should Use Python* `if __name__ == "__main__"`](https://www.youtube.com/watch?v=l3aRTwWanOE)
+
+[Intermediate Python Tutorial: How to Use the __init__.py File](https://www.youtube.com/watch?v=cONc0NcKE7s)
