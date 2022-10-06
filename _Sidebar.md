@@ -1,8 +1,8 @@
 # [[ Home ]]
 
 # Advanced Python
-- [[ Enums ]]
 - [[ Python From the Start ]]
+- [[ Enums ]]
 
 ***
 
