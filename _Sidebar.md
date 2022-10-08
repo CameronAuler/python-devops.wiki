@@ -4,6 +4,7 @@
 - [[ Python From the Start ]]
 - [[ Enums ]]
 - [[ Directory Traversal ]]
+- [[ Python Packages ]]
 
 ***
 
