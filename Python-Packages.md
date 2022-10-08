@@ -1,0 +1,2 @@
+- [Packaging Data Using Structs in Python](https://www.youtube.com/watch?v=gViM3ZuDQrw)
+- [Publish Your Own Python Package](https://www.youtube.com/watch?v=tEFkHEKypLI)
