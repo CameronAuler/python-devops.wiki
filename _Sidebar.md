@@ -8,6 +8,7 @@
 - [[ Python APIs ]]
 - [[ Python Subprocess ]]
 - [[ Python Super() ]]
+- [[ NumPy ]]
 - [[ Bad Habits ]]
 
 ***
