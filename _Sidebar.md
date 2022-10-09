@@ -8,6 +8,7 @@
 - [[ Python APIs ]]
 - [[ Python Subprocess ]]
 - [[ Python Super() ]]
+- [[ Bad Habits ]]
 
 ***
 
@@ -27,5 +28,3 @@
 
 # 4. Software Compilation
 - [ ] [[ Exporting Python To Executable Files ]]
-
-# Common Bad Habits
