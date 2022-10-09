@@ -9,7 +9,7 @@ subprocess.run("echo Hello", shell=True)
 ```
 ### Output:
 ```
-PS C:\Users\CM8817\Github\CSDEV.py\Code\Subprocesses> python sub.py
+PS C:\Users\CM8817\Github\CSDEV.py\Code\Subprocess> python sub.py
 Hello
 ```
 
