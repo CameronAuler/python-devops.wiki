@@ -27,3 +27,5 @@
 
 # 4. Software Compilation
 - [ ] [[ Exporting Python To Executable Files ]]
+
+# Common Bad Habits
