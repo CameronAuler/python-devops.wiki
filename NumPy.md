@@ -1,0 +1,2 @@
+- [Building a neural network FROM SCRATCH (no Tensorflow/Pytorch, just numpy & math)](https://www.youtube.com/watch?v=w8yWXqWQYmU)
+- [Ultimate Guide to NumPy Arrays - VERY DETAILED TUTORIAL for beginners!](https://www.youtube.com/watch?v=lLRBYKwP8GQ)
