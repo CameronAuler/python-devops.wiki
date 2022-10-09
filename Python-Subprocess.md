@@ -3,7 +3,7 @@
 ## subprocess.run()
 The `subprocess.run()` function passes a system command to the system. The required keyword arguments include `shell` which determines if the command is passed through the command shell(*CMD*) or not. The code for running a basic command is shown below.
 
-### put.py Code
+### put.py Code:
 ```
 import subprocess
 
