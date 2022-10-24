@@ -1,11 +1,13 @@
 # [[ Home ]]
 
 # Learning Basic Python
+- [[ Installing Python ]]
 - [[ Data Types ]]
    - [[ Strings ]]
    - [[ Numbers ]]
 - [[ Comments ]]
 - [[ Print ]]
+- [[ Input ]]
 - [[ Variables ]]
 - [[ Casting ]]
 - [[ Operators ]]
@@ -17,6 +19,7 @@
    - [[ Arrays ]]
 - [[ Statements ]]
    - [[ If Statements ]]
+   - [[ Exception Statements ]]
 - [[ Loops ]]
    - [[ While Loop ]]
    - [[ For Loop ]]
@@ -30,6 +33,14 @@
 
 # Learning Advanced Python
 - [[ Object Oriented Programming ]]
+- [[ Python File Handling ]]
+- 
+- [[ Built-in Modules ]]
+   - [[ math.py ]]
+   - [[ datetime.py ]]
+   - [[ json.py ]]
+   - [[ re.py ]]
+- [[ Modularization ]]
 - [[ Python From the Start ]]
 - [[ Enums ]]
 - [[ Directory Traversal ]]
