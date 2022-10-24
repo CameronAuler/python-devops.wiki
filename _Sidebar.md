@@ -1,8 +1,35 @@
 # [[ Home ]]
 
 # Learning Basic Python
+- [[ Data Types ]]
+   - [[ Strings ]]
+   - [[ Numbers ]]
+- [[ Comments ]]
+- [[ Print ]]
+- [[ Variables ]]
+- [[ Casting ]]
+- [[ Operators ]]
+- [[ Data Structures ]]
+   - [[ Lists ]]
+   - [[ Tuples ]]
+   - [[ Sets ]]
+   - [[ Dictionaries ]]
+   - [[ Arrays ]]
+- [[ Statements ]]
+   - [[ If Statements ]]
+- [[ Loops ]]
+   - [[ While Loop ]]
+   - [[ For Loop ]]
+- [[ Functions ]]
+- [[ Classes ]]
+   - [[ Inheritance ]]
+- [[ Concepts ]]
+   - [[ Iteration ]]
+   - [[ Scope ]]
+- [[ Python Quirks ]]
 
 # Learning Advanced Python
+- [[ Object Oriented Programming ]]
 - [[ Python From the Start ]]
 - [[ Enums ]]
 - [[ Directory Traversal ]]
@@ -11,6 +38,7 @@
 - [[ Python Subprocess ]]
 - [[ Python Super() ]]
 - [[ NumPy ]]
+- [[ Lambdas ]]
 - [[ Bad Habits ]]
 
 ***
