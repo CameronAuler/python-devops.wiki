@@ -1,5 +1,7 @@
 # [[ Home ]]
 
+# Learning Basic Python
+
 # Learning Advanced Python
 - [[ Python From the Start ]]
 - [[ Enums ]]
