@@ -52,6 +52,7 @@
 - [[ Lambdas ]]
 - [[ Bad Habits ]]
 - [[ ANSCII ]]
+- [[ Runtime Speed ]]
 
 ***
 
