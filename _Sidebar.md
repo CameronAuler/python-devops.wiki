@@ -6,8 +6,8 @@
 # Learning Basic Python
 - [[ Installing Python ]]
 - [[ Data Types ]]
-   - [[ Strings ]]
-   - [[ Numbers ]]
+   - [[ Integers ]]
+   - [[ Floating Point Numbers ]]
 - [[ Comments ]]
 - [[ Print ]]
 - [[ Input ]]
