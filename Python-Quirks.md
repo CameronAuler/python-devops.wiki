@@ -1,1 +1,2 @@
 - [Python Is Weird...](https://www.youtube.com/watch?v=hz7ipeH5Dug)
+- [STOP Making These Python Mistakes](https://www.youtube.com/watch?v=sXE5298aDPw)
