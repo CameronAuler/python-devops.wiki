@@ -1,1 +1,2 @@
 - [Python Tuples](https://www.youtube.com/watch?v=JKog1_A0xGE)
+- [Named Tuples in Python](https://www.youtube.com/watch?v=Xps_BvyGXwo)
