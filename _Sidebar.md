@@ -57,11 +57,12 @@
 - [[ NumPy ]]
 - [[ Lambdas ]]
 - [[ Bad Habits ]]
-- [[ ANSCII ]]
+- [[ ASCII ]]
 - [[ Runtime Speed ]]
 - [[ Decorators ]]
 
 # Secure Python Programming
+- [python: why reload() is a bad idea (beginner - intermediate) anthony explains #305](https://www.youtube.com/watch?v=oOs2JQu8KEw)
 
 ***
 
