@@ -1,1 +1,2 @@
 - [Diagnose slow Python code. (Feat. async/await)](https://www.youtube.com/watch?v=m_a0fN48Alw)
+- [Why is Python so Slow?](https://www.youtube.com/watch?v=x2IQP8iug3c&t=10s)
