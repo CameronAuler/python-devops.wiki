@@ -1,0 +1,1 @@
+- [Python Is Weird...](https://www.youtube.com/watch?v=hz7ipeH5Dug)
