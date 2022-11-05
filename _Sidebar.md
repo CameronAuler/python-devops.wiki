@@ -57,6 +57,7 @@
 - [[ Bad Habits ]]
 - [[ ANSCII ]]
 - [[ Runtime Speed ]]
+- [[ Decorators ]]
 
 # Secure Python Programming
 
