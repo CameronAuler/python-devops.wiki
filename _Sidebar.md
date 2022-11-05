@@ -4,6 +4,7 @@
 - [[ Template Page ]]
 
 # Learning Basic Python
+- [[ Data Structures and Algorithms ]]
 - [[ Installing Python ]]
 - [[ Data Types ]]
    - [[ Numbers ]]
