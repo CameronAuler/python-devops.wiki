@@ -38,7 +38,7 @@
 # Learning Advanced Python
 - [[ Object Oriented Programming ]]
 - [[ Python File Handling ]]
-- 
+- [[ Python Memory Management ]]
 - [[ Built-in Modules ]]
    - [[ math.py ]]
    - [[ datetime.py ]]
