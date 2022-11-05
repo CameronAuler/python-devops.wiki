@@ -1,5 +1,8 @@
 # [[ Home ]]
 
+# Templates
+- [[ Template Page ]]
+
 # Learning Basic Python
 - [[ Installing Python ]]
 - [[ Data Types ]]
