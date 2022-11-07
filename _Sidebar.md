@@ -6,6 +6,7 @@
 # Learning Basic Python
 - [[ Data Structures and Algorithms ]]
 - [[ Installing Python ]]
+- [[ Python Troubleshooting ]]
 - [[ Data Types ]]
    - [[ Numbers ]]
    - [[ Strings ]]
