@@ -1,4 +1,4 @@
-***This page will contain any troubleshooting information for Windows, Linux, and Mac.
+***This page will contain any troubleshooting information for Windows, Linux, and Mac.***
 
 
 ## Mac
