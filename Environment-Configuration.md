@@ -42,12 +42,12 @@ python3 --version
 ```
 
 ## 3. Installing Python on Linux
-### 3.1 **Depending on your distribution, Python may already be installed. Check the current version**
+#### 3.1 **Depending on your distribution, Python may already be installed. Check the current version**
 ```
 python3 --version
 ```
 
-### 3.2 **If not installed, use your distro’s package manager**
+#### 3.2 **If not installed, use your distro’s package manager**
 - **Debian/Ubuntu**
 ```
 sudo apt-get update
@@ -65,12 +65,12 @@ sudo pacman -S python python-pip
 ```
 
 ## Virtual Environments (Recommended for Each Project)
-1. **Create a virtual environment**
+#### 1. **Create a virtual environment**
 ```
 # For Python 3.x
 python3 -m venv myenv
 ```
-2. **Activate the environment**
+#### 2. **Activate the environment**
 - **Windows**
 ```
 .\myenv\Scripts\activate
@@ -79,7 +79,7 @@ python3 -m venv myenv
 ```
 source myenv/bin/activate
 ```
-3. **Deactivate the environment**
+#### 3. **Deactivate the environment**
 ```
 deactivate
 ```
