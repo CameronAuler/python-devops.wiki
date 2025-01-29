@@ -1,1 +1,0 @@
-[Mark Smith - Publish a (Perfect) Python Package on PyPI](https://www.youtube.com/watch?v=-WDV0-OB4fE)
