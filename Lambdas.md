@@ -1,1 +1,0 @@
-[Lambdas](https://www.youtube.com/watch?v=tMWfy0bClnc)
