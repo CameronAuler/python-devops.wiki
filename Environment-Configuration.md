@@ -1,7 +1,5 @@
 # Environment Configuration
 
----
-
 ## 1. Installing Python on Different Operating Systems
 
 ### 1.1 Windows
