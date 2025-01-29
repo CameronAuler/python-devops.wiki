@@ -1,13 +1,13 @@
 ## 1. Installing Python on Windows
 
-1.1 Download the latest installer from
+### 1.1 Download the latest installer from
    [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
 
-1.2 **Run the Installer**:
+### 1.2 **Run the Installer**:
    - Check the box for **"Add Python to PATH"** during the installation process.
    - Follow the on-screen instructions to complete the installation.
 
-1.3 **Verify Installation**:
+### 1.3 **Verify Installation**:
 ```
 python --version
 ```
@@ -17,11 +17,11 @@ py --version
 ```
 
 ## 2. Installing Python on MacOS
-2.1 Download the latest installer from https://www.python.org/downloads/macos/.
+### 2.1 Download the latest installer from https://www.python.org/downloads/macos/.
 
-2.2 Open the DMG file and follow the installation prompts.
+### 2.2 Open the DMG file and follow the installation prompts.
 
-2.3 Add Python to PATH if needed (most installers automatically configure your PATH).
+### 2.3 Add Python to PATH if needed (most installers automatically configure your PATH).
 
 ### Using Homebrew (Recommended for Advanced Users)
 1. Install Homebrew
@@ -41,12 +41,12 @@ python3 --version
 ```
 
 ## 3. Installing Python on Linux
-3.1 Depending on your distribution, Python may already be installed. Check the current version
+### 3.1 Depending on your distribution, Python may already be installed. Check the current version
 ```
 python3 --version
 ```
 
-3.2 If not installed, use your distro’s package manager
+### 3.2 If not installed, use your distro’s package manager
 - Debian/Ubuntu
 ```
 sudo apt-get update
