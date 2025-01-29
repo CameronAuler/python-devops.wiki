@@ -128,3 +128,34 @@ print(x)  # 0.0
 0.0
 0.0
 ```
+
+# Bitwise Operators
+# Assignment Operators
+| Operator | Description | Example | Binary Calculation| Output |
+| -------- | ----------- | ------- | ---------- | ------ |
+| `&` | AND | `a & b` | `101 & 011 = 001` | `1` |
+| `|` | OR | `a | b` | `101 | 011 = 111` | `7` |
+| `^` | XOR | `a ^ b` | `101 ^ 011 = 110` | `6` |
+| `~` | NOT | `~a` | `~101 = ...11111010` | `-6` |
+| `<<` | Left Shift | `a << 1` | `101 << 1 = 1010` | `10` |
+| `>>` | Right Shift | `a >> 1` | `101 >> 1 = 10` | `2` |
+```
+a = 5  # 101 in binary
+b = 3  # 011 in binary
+
+print(a & b)   # Bitwise AND
+print(a | b)   # Bitwise OR
+print(a ^ b)   # Bitwise XOR
+print(~a)      # Bitwise NOT
+print(a << 1)  # Left Shift (multiply by 2)
+print(a >> 1)  # Right Shift (divide by 2)
+```
+```
+# Output:
+1
+7
+6
+-6
+10
+2
+```
