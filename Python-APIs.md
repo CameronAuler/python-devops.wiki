@@ -1,3 +1,0 @@
-- [Python API | Python HTTP Request And Response | Python Tutorial For Beginners | Edureka](https://www.youtube.com/watch?v=KM_9in6ei50)
-- [Create your own Public API in Python Tutorial](https://www.youtube.com/watch?v=5ZMpbdK0uqU)
-- [Working with APIs in Python - Code in 10 Minutes](https://www.youtube.com/watch?v=hpc5jyVpUpw)
