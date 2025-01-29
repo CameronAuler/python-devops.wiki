@@ -40,7 +40,7 @@ brew install python
 python3 --version
 ```
 
-3. Installing Python on Linux
+## 3. Installing Python on Linux
 3.1 Depending on your distribution, Python may already be installed. Check the current version
 ```
 python3 --version
