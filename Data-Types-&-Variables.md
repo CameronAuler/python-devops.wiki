@@ -1,5 +1,81 @@
+# Variables
+A named reference to a value stored in memory. Variables do not require explicit declaration and can store different data types. Python is dynamically typed, meaning you don’t need to declare the type of a variable—it’s inferred from the assigned value.
+```
+x = 10        # Integer variable
+name = "John" # String variable
+pi = 3.14     # Float variable
+```
+
+### Variable Naming Rules
+- Can contain letters (a-z, A-Z), digits (0-9), and underscores (_).
+- Cannot start with a number.
+- Cannot contain special characters like @, $, %.
+- Cannot use reserved keywords (if, def, class, etc.).
+- Case-sensitive (age and Age are different variables).
+
+#### Valid Examples
+```
+user_name = "Alice"  # Snake_case (recommended)
+age = 25
+MAX_LIMIT = 100  # Constants (by convention, use uppercase)
+```
+
+#### Invalid Examples
+```
+1name = "John"   # ❌ Cannot start with a number
+my-name = "Sam"  # ❌ Hyphens are not allowed
+def = 10         # ❌ Cannot use reserved keywords
+```
+
+### Multi-variable Assignment
+Python allows assigning values to multiple variables in a single line.
+```
+a, b, c = 1, 2, 3
+print(a, b, c)  # Output: 1 2 3
+```
+
+#### Same Value Multi-variable Assignment
+```
+x = y = z = 100
+print(x, y, z)  # Output: 100 100 100
+```
+
+### Constants
+A named value that cannot be modified. Python does not have a built-in constant type, but by convention, uppercase names indicate constants.
+```
+PI = 3.14159
+MAX_USERS = 1000
+```
+
+### Variable Scope & Lifetime
+A variable’s scope determines where it can be accessed.
+- **Local Variable** – Defined inside a function, accessible only within that function.
+- **Global Variable** – Defined outside functions, accessible everywhere.
+- **Nonlocal Variable** – Used in nested functions to refer to a variable in an enclosing function.
+
+#### Local
+```
+x = 10  # Global variable
+
+def my_function():
+    y = 5  # Local variable
+    print(y)  # Accessible inside the function
+
+print(x)  # Accessible anywhere
+```
+
+#### Global
+```
+def modify_global():
+    global x
+    x = 50  # Modifies the global variable
+
+modify_global()
+print(x)  # Output: 50
+```
+
 # Numbers
-### Integers
+### Integers (`int`)
 Includes whole numbers: positive, negative, zero, and no decimals. Python 3 has no explicit limit on the size of an integer (*apart from available memory*).
 ```
 x = 10       # Integer
@@ -8,7 +84,7 @@ z = 1000000  # Large Integer
 print(type(x))  # Output: <class 'int'>
 ```
 
-### Floats (Floating-point numbers)
+### Floating-point numbers (`float`)
 Numbers with a decimal point or in exponential notation. Used for real numbers (*any number that can be found on the number line*).
 ```
 a = 10.5    # Float
@@ -17,7 +93,7 @@ c = 1.2e3   # Scientific notation (1.2 × 10³)
 print(type(a))  # Output: <class 'float'>
 ```
 
-### Complex Numbers
+### Complex Numbers (`complex`)
 A type of number that includes both real and imaginary parts. Written as a + bj, where j is the imaginary unit.
 ```
 c1 = 3 + 4j
@@ -86,8 +162,46 @@ b = False
 print(a + 1)  # Output: 2 (True behaves as 1)
 print(b * 5)  # Output: 0 (False behaves as 0)
 ```
-### NoneType
+### NoneType (`none`)
 `None` represents the absence of a value or a null value.
+```
+x = None
+print(x)       # Output: None
+print(type(x)) # Output: <class 'NoneType'>
+```
 
+# Type Conversion & Casting
+### Implicit Type Conversion (Automatic)
+Python automatically converts smaller data types to larger ones.
+```
+num_int = 5
+num_float = 2.5
+
+result = num_int + num_float  # int + float → float
+print(result)       # Output: 7.5
+print(type(result)) # Output: <class 'float'>
+```
+
+### Explicit Type Conversion (Casting)
+You can manually convert data types using built-in functions.
+```
+# Convert int to float
+x = float(10)  
+print(x)  # Output: 10.0
+
+# Convert float to int (truncates decimal)
+y = int(3.99)  
+print(y)  # Output: 3
+
+# Convert number to string
+num = 123
+str_num = str(num)
+print(str_num)  # Output: '123'
+
+# Convert string to int
+str_val = "456"
+int_val = int(str_val)
+print(int_val)  # Output: 456
+```
 
 # Variables
