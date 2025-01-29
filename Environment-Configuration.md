@@ -1,8 +1,4 @@
-# Environment Configuration
-
-## 1. Installing Python on Different Operating Systems
-
-### 1.1 Windows
+### 1 Installing Python on Windows
 
 1. **Download** the latest Python installer from the official website:  
    [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
