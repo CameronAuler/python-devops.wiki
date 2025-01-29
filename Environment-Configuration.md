@@ -1,4 +1,6 @@
-## 1. Installing Python on Windows
+
+
+# 1. Installing Python on Windows
 
 #### 1.1 **Download the latest installer**
    [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
@@ -16,7 +18,7 @@ or
 py --version
 ```
 
-## 2. Installing Python on MacOS
+# 2. Installing Python on MacOS
 #### 2.1 **Download the latest installer**
    [https://www.python.org/downloads/macos/](https://www.python.org/downloads/macos/)
 
