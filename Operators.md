@@ -61,3 +61,71 @@ True
 False
 True
 ```
+
+# Logical Operators
+| Operator | Description | Example | Output |
+| -------- | ----------- | ------- | ------ |
+| `and` | Returns `True` if both conditions are `True` | `True and False`| `False` |
+| `or` | Returns `True` if at least one condition is `True` | `True or False` | `True` |
+| `not` | Reverses the boolean value | `not True` | `False` |
+```
+a = True
+b = False
+
+print(a and b)  # Both must be True
+print(a or b)   # At least one must be True
+print(not a)    # Negation
+```
+```
+# Output:
+False
+True
+False
+```
+
+# Assignment Operators
+# Comparison Operators
+| Operator | Description | Example | Equivalent | Output |
+| -------- | ----------- | ------- | ---------- | ------ |
+| `=` | Assigns value | `x = 5`| `x = 5` | `5` |
+| `+=` | Add and assign | `x += 3` | `x = x + 3` | `8` |
+| `-=` | Subtract and assign | `x -= 2` | `x = x - 2` | `6` |
+| `*=` | Multiply and assign | `x *= 2` | `x = x * 2` | `12` |
+| `/=` | Divide and assign | `x /= 3` | `x = x / 3` | `4.0` |
+| `//=` | Floor divide and assign | `x //= 2` | `x = x // 2` | `2.0` |
+| `%=` | Modulus and assign | `x %= 2` | `x = x % 2` | `0.0` |
+| `**=` | Exponentiate and assign | `x **= 3` | `x = x ** 3` | `0.0` |
+```
+x = 5
+
+x += 3
+print(x)  # 8
+
+x -= 2
+print(x)  # 6
+
+x *= 2
+print(x)  # 12
+
+x /= 3
+print(x)  # 4.0
+
+x //= 2
+print(x)  # 2.0
+
+x %= 2
+print(x)  # 0.0
+
+x **= 3
+print(x)  # 0.0
+```
+```
+# Output:
+8
+6
+12
+4.0
+2.0
+0.0
+0.0
+```
