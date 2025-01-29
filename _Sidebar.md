@@ -1,5 +1,9 @@
 # [[ Home ]]
 
+# Learning the Basics
+
+# Advanced Topics
+
 # Templates
 - [[ Template Page ]]
 
