@@ -11,13 +11,6 @@
 - [[ File Handling ]]
 - [[ Exception Handling ]]
 - [[ Object Oriented Programming (OOP) ]]
-   - Classes & Objects
-   - Instance & class variables
-   - Methods: instance, class, and static methods
-   - Inheritance
-   - Polymorphism
-   - Encapsulation
-   - Magic Methods & operator overloading
 
 # Advanced Topics
 - [[ Advanced Data Structures ]]
