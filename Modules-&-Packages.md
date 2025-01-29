@@ -72,10 +72,6 @@ my_project/                  # Parent project directory
 │   │── helper.py
 ```
 
-
-### Creating a Package
-1. Create a directory `mypackage/`.
-
 ### Add Functions to Modules
 
 #### mypackage/`module1.py`:
@@ -103,7 +99,7 @@ def multiply(a, b):
 ```
 
 ### Importing a Package
-Use `import` to access functions from the package.
+Use `import` to access functions from the package. For this example, the package is imported into `main.py`.
 ```
 import mypackage.module1
 import mypackage.module2
@@ -117,7 +113,7 @@ Hello, Alice!
 8
 ```
 
-### Importing a Specific Function `from` a Package
+### Importing a Specific Function `from` a Package Module
 ```
 from mypackage.module1 import greet
 from mypackage.module2 import add
@@ -129,4 +125,47 @@ print(add(10, 20))
 # Output:
 Hello, Bob!
 30
+```
+
+### Importing Sub-package Modules
+```
+from mypackage.subpackage.module3 import subtract
+
+print(subtract(10, 5))
+```
+```
+# Output:
+5
+```
+
+### Importing Packages in Nested Directories
+If your script is in a deeper directory and you need to import a package from a higher level, use `sys.path` to adjust the import path.
+
+#### Example
+Assume `script.py` is inside another subdirectory (`my_project/scripts/script.py`), and you want to import `mypackage.module1`.
+```
+my_project/
+│── main.py
+│── mypackage/
+│── another_package/
+│── scripts/
+│   │── script.py
+```
+
+#### `scripts/script.py`
+```
+import sys
+import os
+
+# Add the parent directory (my_project) to sys.path
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
+# Now you can import from mypackage
+from mypackage.module1 import greet
+
+print(greet("Charlie"))
+```
+```
+# Output:
+Hello, Charlie!
 ```
