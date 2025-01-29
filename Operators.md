@@ -130,6 +130,7 @@ print(x)  # 0.0
 ```
 
 # Bitwise Operators
+Bitwise Operators in Python perform operations on the binary representations of integers. They are primarily used for tasks like setting, toggling, or checking specific bits, optimizing performance in low-level programming, and implementing algorithms in areas like cryptography, networking, and embedded systems.
 | Operator | Description | Example | Binary Calculation| Output |
 | -------- | ----------- | ------- | ---------- | ------ |
 | `&` | AND | `a & b` | `101 & 011 = 001` | `1` |
