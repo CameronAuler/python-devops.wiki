@@ -84,7 +84,6 @@ False
 ```
 
 # Assignment Operators
-# Comparison Operators
 | Operator | Description | Example | Equivalent | Output |
 | -------- | ----------- | ------- | ---------- | ------ |
 | `=` | Assigns value | `x = 5`| `x = 5` | `5` |
