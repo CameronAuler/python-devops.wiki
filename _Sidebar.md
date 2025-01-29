@@ -3,11 +3,6 @@
 # Learning the Basics
 - [[ Environment Configuration ]]
 - [[ Data Types & Variables ]]
-   - Numbers: Integers, floats, complex numbers
-   - Strings: creation, manipulation, and methods
-   - Booleans and NoneType
-   - Type conversion and casting
-
 - [[ Operators ]]
    - Arithmetic operators
    - Comparison operators
