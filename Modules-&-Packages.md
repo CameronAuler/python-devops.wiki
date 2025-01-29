@@ -54,6 +54,24 @@ print(sin(0))
 # Creating & Using Packages
 A package is a collection of modules organized into a directory. It must contain a special `__init__.py` file.
 
+### Project File Structure
+```
+my_project/                  # Parent project directory
+│── main.py                  # Main script (imports modules from mypackage)
+│── mypackage/               # Package directory
+│   │── __init__.py          # Required for package recognition
+│   │── module1.py           # A sample module
+│   │── module2.py           # Another module
+│   ├── subpackage/          # A subpackage inside mypackage
+│   │   │── __init__.py      # Required for subpackage recognition
+│   │   │── module3.py       # Module inside the subpackage
+│   │   │── module4.py
+│── another_package/         # Another independent package
+│   │── __init__.py
+│   │── helper.py
+```
+
+
 ### Creating a Package
 1. Create a directory `mypackage/`.
 2. Inside, create the following structure:
@@ -66,16 +84,28 @@ mypackage/
 
 ### Add Functions to Modules
 
-#### `module1.py`:
+#### mypackage/`module1.py`:
 ```
 def greet(name):
     return f"Hello, {name}!"
 ```
 
-#### 'module2.py`:
+#### mypackage/'module2.py`:
 ```
 def add(a, b):
     return a + b
+```
+
+#### mypackage/subpackage/'module3.py`:
+```
+def subtract(a, b):
+    return a - b
+```
+
+#### another_package/`helper.py`:
+```
+def multiply(a, b):
+    return a * b
 ```
 
 ### Importing a Package
