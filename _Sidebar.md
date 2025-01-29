@@ -14,9 +14,6 @@
 
 # Advanced Topics
 - [[ Advanced Data Structures ]]
-   - Collections module: namedtuple, deque, Counter, OrderedDict, defaultdict
-   - Heapq and bisect modules
-
 - [[ Decorators ]]
    - Function decorators
    - Class decorators
