@@ -199,6 +199,7 @@ str_num = str(num)
 print(str_num)  # Output: '123'
 
 # Convert string to int
+
 str_val = "456"
 int_val = int(str_val)
 print(int_val)  # Output: 456
