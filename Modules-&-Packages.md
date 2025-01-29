@@ -169,3 +169,110 @@ print(greet("Charlie"))
 # Output:
 Hello, Charlie!
 ```
+
+# Commonly used Modules
+### Mathematics & Scientific Computing
+| Module | Description |
+| ---------------- | ----------------- |
+| `math` | Provides mathematical functions like `sqrt()`, `sin()`, `cos()`, and `log()`. |
+| `cmath` | Similar to `math`, but supports complex numbers. |
+| `random` | Generates random numbers, shuffles sequences, and selects random items. |
+| `statistics` | Provides statistical functions like mean, median, and mode. |
+| `decimal` | Performs high-precision decimal arithmetic, useful for financial calculations. |
+| `fractions` | Supports rational number calculations using fractions. |
+
+### Date & Time Handling
+| Module | Description |
+| ---------------- | ----------------- |
+| `datetime` | Provides functions for working with dates and times. |
+| `time` | Handles time-related functions, such as sleeping, measuring execution time, and formatting time. |
+| `calendar` | Supports calendar-related functions, such as generating and formatting calendars. |
+| `zoneinfo` | Provides time zone support in compliance with the IANA time zone database. |
+
+### File Handling & Operating System Interaction
+| Module | Description |
+| ---------------- | ----------------- |
+| `os` | Interfaces with the operating system for file management and environment variables. |
+| `sys` | Provides access to system-specific parameters and functions, such as command-line arguments. |
+| `shutil` | Supports high-level file operations like copying and moving files. |
+| `pathlib` | Offers an object-oriented approach to working with file paths. |
+| `tempfile` | Creates and manages temporary files and directories. |
+| `fnmatch` | Implements filename matching using wildcard patterns. |
+| `glob` | Finds files using shell-like wildcard matching. |
+
+### Data Serialization & Parsing
+| Module | Description |
+| ---------------- | ----------------- |
+| `json` | Parses and generates JSON data, useful for web applications and APIs. |
+| `csv` | Reads and writes CSV files, useful for handling spreadsheet data. |
+| `xml.etree.ElementTree` | Parses and manipulates XML documents in a tree structure. |
+| `configparser` | Reads and writes configuration files in `.ini` format. |
+| `pickle` | Serializes and deserializes Python objects for storage or transmission. |
+
+### Networking & Internet Protocols
+| Module | Description |
+| ---------------- | ----------------- |
+| `socket` | Provides low-level networking support for sockets and protocols. |
+| `http.client` | Supports HTTP requests and responses at a low level. |
+| `urllib` | Fetches data across the web using HTTP and FTP. |
+| `requests` | A third-party module, but widely used for making HTTP requests (consider using it instead of `urllib`). |
+| `smtplib` | Sends emails using SMTP (Simple Mail Transfer Protocol). |
+| `imaplib` | Reads and manages emails using IMAP (Internet Message Access Protocol). |
+| `email` | Constructs, parses, and manages email messages. |
+
+### Text Processing & Regular Expressions
+| Module | Description |
+| ---------------- | ----------------- |
+| `re` | Implements regular expressions for pattern matching in strings. |
+| `string` | Provides string manipulation tools and predefined string constants. |
+| `textwrap` | Formats and wraps text for improved readability. |
+| `difflib` | Compares sequences and generates differences (useful for comparing texts). |
+| `unicodedata` | Works with Unicode characters and provides Unicode properties. |
+
+### Concurrency & Parallelism
+| Module | Description |
+| ---------------- | ----------------- |
+| `threading` | Implements threading for concurrent execution of tasks. |
+| `multiprocessing` | Supports parallel processing using multiple CPU cores. |
+| `asyncio` | Provides asynchronous programming features for handling non-blocking tasks. |
+| `concurrent.futures` | Manages parallel execution with high-level threading and process pools. |
+| `queue` | Implements multi-threaded queues for task management. |
+
+### Debugging, Testing & Logging
+| Module | Description |
+| ---------------- | ----------------- |
+| `logging` | Logs messages for debugging and monitoring applications. |
+| `traceback` | Prints and extracts stack traces for debugging. |
+| `pdb` | Python’s built-in debugger for step-by-step code execution. |
+| `unittest` | Supports unit testing and test discovery. |
+| `doctest` | Checks code examples embedded in docstrings. |
+| `warnings` | Manages warning messages for deprecated features and runtime issues. |
+
+### Cryptography & Security
+| Module | Description |
+| ---------------- | ----------------- |
+| `hashlib` | Generates cryptographic hashes (MD5, SHA-256, etc.). |
+| `hmac` | Implements message authentication codes using cryptographic hash functions. |
+| `secrets` | Generates cryptographically secure random numbers for passwords and tokens. |
+| `ssl` | Manages SSL and TLS encryption for secure network connections. |
+
+### Compression & File Archiving
+| Module | Description |
+| ---------------- | ----------------- |
+| `zipfile` | Reads and writes `.zip` archive files. |
+| `tarfile` | Reads and writes `.tar` archive files. |
+| `gzip` | Compresses and decompresses `.gz` files. |
+| `bz2` | Provides compression using the BZ2 algorithm. |
+| `lzma` | Implements LZMA compression for `.xz` files. |
+
+### Miscellaneous Utilities
+| Module | Description |
+| ---------------- | ----------------- |
+| `itertools` | Implements iterators for efficient looping and combination generation. |
+| `functools` | Provides higher-order functions for function manipulation. |
+| `operator` | Supports efficient mathematical and logical operations. |
+| `collections` | Implements advanced data structures like `Counter`, `deque`, and `defaultdict`. |
+| `heapq` | Provides heap queue algorithms for priority queues. |
+| `bisect` | Implements binary search for sorted lists. |
+| `typing` | Introduces type hints for better code clarity and linting. |
+| `enum` | Implements enumerations for defining constant sets of values. |
