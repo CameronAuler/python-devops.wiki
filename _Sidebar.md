@@ -115,27 +115,11 @@
 # Templates
 - [[ Template Page ]]
 
-# Learning Basic Python
-- [[ Data Structures and Algorithms ]]
-- [[ Installing Python ]]
+
 - [[ Python Troubleshooting ]]
-- [[ Statements ]]
-   - [[ If Statements ]]
-   - [[ Exception Statements ]]
-- [[ Loops ]]
-   - [[ While Loop ]]
-   - [[ For Loop ]]
-- [[ Functions ]]
-- [[ Classes ]]
-   - [[ Inheritance ]]
-- [[ Concepts ]]
-   - [[ Iteration ]]
-   - [[ Scope ]]
 - [[ Python Quirks ]]
 
 # Learning Advanced Python
-- [[ Object Oriented Programming ]]
-- [[ Python File Handling ]]
 - [[ Python Memory Management ]]
 - [[ Built-in Modules ]]
    - [[ math ]]
