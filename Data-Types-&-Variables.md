@@ -144,6 +144,7 @@ print(s.strip())      # Remove leading/trailing spaces
 print(s.replace("Python", "World"))  # Replace text
 print(s.split(","))   # Split string into a list
 ```
+```
 # Output:
 '  hello, python!  '
 '  HELLO, PYTHON!  '
