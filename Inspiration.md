@@ -1,1 +1,0 @@
-Inspiration comes from many sources. It can come in the form of a paycheck, a problem or shortcoming with our modern digital infrastructure, or problems or potential innovations that people run into on the internet, etc. You can look for potential services that could be upgraded, come up with your own tool for a particular cybersecurity task, program a video game or website, etc.
