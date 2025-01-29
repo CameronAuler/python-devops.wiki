@@ -26,7 +26,7 @@ py --version
 
 #### 2.3 **Add Python to PATH if needed (most installers automatically configure your PATH).**
 
-### Using Homebrew (Recommended for Advanced Users)
+## Using Homebrew (Recommended for Advanced Users)
 #### 1. **Install Homebrew**
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -43,7 +43,7 @@ brew install python
 python3 --version
 ```
 
-## 3. Installing Python on Linux
+# 3. Installing Python on Linux
 #### 3.1 **Depending on your distribution, Python may already be installed. Check the current version**
 ```
 python3 --version
@@ -66,7 +66,7 @@ sudo dnf install python3 python3-pip
 sudo pacman -S python python-pip
 ```
 
-## Virtual Environments (Recommended for Each Project)
+# Virtual Environments (Recommended for Each Project)
 #### 1. **Create a virtual environment**
 ```
 # For Python 3.x
