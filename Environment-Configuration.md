@@ -1,4 +1,4 @@
-### 1. Installing Python on Windows
+## 1. Installing Python on Windows
 
 1. **Download** the latest Python installer from the official website:  
    [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
