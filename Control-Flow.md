@@ -83,3 +83,52 @@ while count < 3:
 1
 2
 ```
+
+# Loop Control Statements
+### `break`
+Exits the loop prematurely when a condition is met.
+```
+for i in range(5):
+    if i == 3:
+        break
+    print(i)
+```
+```
+# Output:
+0
+1
+2
+```
+
+### `continue`
+Skips the current iteration and moves to the next.
+```
+for i in range(5):
+    if i == 3:
+        continue
+    print(i)
+```
+```
+# Output:
+0
+1
+2
+4
+```
+
+### `pass`
+A placeholder that does nothing. Often used for future code.
+```
+for i in range(5):
+    if i == 3:
+        pass  # Placeholder for future logic
+    print(i)
+```
+```
+# Output:
+0
+1
+2
+3
+4
+```
