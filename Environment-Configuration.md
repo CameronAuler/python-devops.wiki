@@ -17,7 +17,7 @@
 ```
 python --version
 ```
-
+or
 ```
 py --version
 ```
