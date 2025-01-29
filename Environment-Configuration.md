@@ -24,3 +24,10 @@ or
    ```powershell
    py --version
 
+1.2 macOS
+Using the Official Installer
+Download the latest installer from https://www.python.org/downloads/macos/.
+Open the DMG and follow the installation prompts.
+Add Python to PATH if needed (most installers automatically configure your PATH).
+Using Homebrew (Recommended for Advanced Users)
+Install Homebrew if you don’t have it:
