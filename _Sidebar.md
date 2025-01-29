@@ -15,10 +15,6 @@
 # Advanced Topics
 - [[ Advanced Data Structures ]]
 - [[ Decorators ]]
-   - Function decorators
-   - Class decorators
-   - Understanding functools.wraps
-
 - [[ Generators and Iterators ]]
    - Creating and using generators
    - Generator expressions
