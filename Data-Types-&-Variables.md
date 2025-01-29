@@ -134,24 +134,156 @@ print(text[-1])    # Output: 'n' (last character)
 print(text[0:3])   # Output: 'Pyt' (slicing from index 0 to 2)
 ```
 
-### Common String Methods
+### String Methods
+#### Example Variables
 ```
 s = "  Hello, Python!  "
+s_alpha = "PythonRocks"
+s_digit = "12345"
+s_space = "   "
+s_mixed = "Python123"
+s_multiline = "Hello\nPython"
+s_sentence = "hello, python is fun!"  # Added for capitalize() method
+```
 
-print(s.lower())      # Convert to lowercase
-print(s.upper())      # Convert to uppercase
-print(s.strip())      # Remove leading/trailing spaces
-print(s.replace("Python", "World"))  # Replace text
-print(s.split(","))   # Split string into a list
+#### Case Conversion
+```
+# Case Conversion
+print(s.lower())                # Convert to lowercase
+print(s.upper())                # Convert to uppercase
+print(s_sentence.capitalize())  # Capitalize the first character
+print(s_sentence.title())       # Capitalize the first character of each word
+print(s.swapcase())             # Swap the case of each character
 ```
 ```
 # Output:
 '  hello, python!  '
 '  HELLO, PYTHON!  '
-'Hello, Python!'
-'  Hello, World!  '
-['  Hello', ' Python!  ']
+'Hello, python is fun!'
+'Hello, Python Is Fun!'
+'  hELLO, pYTHON!  '
 ```
+
+#### Whitespace Management
+```
+# Whitespace Management
+print(s.strip())          # Remove leading/trailing whitespace
+print(s.lstrip())         # Remove leading whitespace
+print(s.rstrip())         # Remove trailing whitespace
+print(s_space.isspace())  # Check if string contains only whitespace
+```
+```
+# Output:
+'Hello, Python!'
+'Hello, Python!  '
+'  Hello, Python!'
+True
+```
+
+#### Search & Replace
+```
+# Search and Replace
+print(s.replace("Python", "World"))  # Replace substring
+print(s.find("Python"))              # Find index of first occurrence (-1 if not found)
+print(s.rfind("Python"))             # Find index of last occurrence
+print(s.index("Python"))             # Find index of first occurrence (ValueError if not found)
+print(s.rindex("Python"))            # Find index of last occurrence (ValueError if not found)
+```
+```
+# Output:
+'  Hello, World!  '
+8
+8
+8
+8
+```
+
+#### Split & Join
+```
+# Split and Join
+print(s.split(","))                  # Split string by delimiter
+print(s.splitlines())                # Split string into lines
+print("-".join(s_alpha))             # Join characters with a delimiter
+```
+```
+# Output:
+['  Hello', ' Python!  ']
+['  Hello, Python!  ']
+'P-y-t-h-o-n-R-o-c-k-s'
+```
+
+#### Check String Properties
+```
+# Check String Properties
+print(s_alpha.isalpha())            # Check if all characters are alphabetic
+print(s_digit.isdigit())            # Check if all characters are digits
+print(s_mixed.isalnum())            # Check if all characters are alphanumeric
+print(s_alpha.islower())            # Check if all characters are lowercase
+print(s_alpha.isupper())            # Check if all characters are uppercase
+print(s_alpha.startswith("Py"))    # Check if string starts with a substring
+print(s_alpha.endswith("Rocks"))   # Check if string ends with a substring
+```
+```
+# Output:
+True
+True
+True
+False
+False
+True
+True
+```
+
+#### String Alignment
+```
+# Alignment Methods
+print(s.center(20, "-"))            # Center the string with padding
+print(s.ljust(20, "*"))             # Left-align the string with padding
+print(s.rjust(20, "."))             # Right-align the string with padding
+```
+```
+# Output:
+'---  Hello, Python!  ---'
+'  Hello, Python!  ******'
+'......  Hello, Python!  '
+```
+
+#### Encode & Decode
+```
+# Encode and Decode
+encoded = s.encode("utf-8")          # Encode string to bytes
+print(encoded)
+print(encoded.decode("utf-8"))       # Decode bytes to string
+```
+```
+# Output:
+b'  Hello, Python!  '
+'  Hello, Python!  '
+```
+
+#### Count Occurrences
+```
+# Count Occurrences
+print(s.count("l"))                 # Count occurrences of a substring
+```
+```
+# Output:
+3
+```
+
+#### String Testing
+```
+# String Testing
+print(s_multiline.isprintable())    # Check if all characters are printable
+print(s_alpha.isidentifier())       # Check if valid Python identifier
+```
+```
+# Output:
+False
+True
+```
+
+
 
 # Booleans and NoneType
 ### Boolean (`bool`)
