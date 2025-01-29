@@ -130,7 +130,6 @@ print(x)  # 0.0
 ```
 
 # Bitwise Operators
-# Assignment Operators
 | Operator | Description | Example | Binary Calculation| Output |
 | -------- | ----------- | ------- | ---------- | ------ |
 | `&` | AND | `a & b` | `101 & 011 = 001` | `1` |
