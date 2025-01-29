@@ -1,1 +1,0 @@
-- [python: why reload() is a bad idea (beginner - intermediate) anthony explains #305](https://www.youtube.com/watch?v=oOs2JQu8KEw)
