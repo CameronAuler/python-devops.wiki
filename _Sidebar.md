@@ -101,12 +101,6 @@
 
 # Learning Advanced Python
 - [[ Python Memory Management ]]
-- [[ Built-in Modules ]]
-   - [[ math ]]
-   - [[ datetime ]]
-   - [[ json ]]
-   - [[ re ]]
-   - [[ collections ]]
 - [[ Modularization ]]
 - [[ Python From the Start ]]
 - [[ Enums ]]
