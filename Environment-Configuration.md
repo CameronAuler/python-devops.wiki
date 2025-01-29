@@ -20,6 +20,7 @@ Setting up your Python environment correctly is crucial for a smooth development
 3. **Verify Installation**:
    ```powershell
    python --version
-
-py --version
+or
+   ```powershell
+   py --version
 
