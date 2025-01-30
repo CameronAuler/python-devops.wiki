@@ -1,3 +1,5 @@
+Generators and iterators allow efficient handling of large datasets by producing values on demand instead of storing them in memory. This is useful for working with large files, infinite sequences, and streaming data.
+
 # Iterators
 An iterator is an object that implements the `__iter__()` and `__next__()` methods. It allows looping through a sequence without storing all elements in memory. `iter()` creates an iterator from an iterable, and `next()` retrieves the next item. It is mainly used for lazy evaluation, working with large datasets, and stream processing.
 ```
