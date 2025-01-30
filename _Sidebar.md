@@ -17,9 +17,6 @@
 - [[ Decorators ]]
 - [[ Generators and Iterators ]]
 - [[ Context Managers ]]
-   - Using the with statement
-   - Creating custom context managers with contextlib
-
 - [[ Metaprogramming ]]
    - Understanding metaclasses
    - Dynamic class creation
