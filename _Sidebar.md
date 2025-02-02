@@ -27,25 +27,7 @@
 - [[ File and Data Serialization ]]
 - [[ Regular Expressions ]]
 - [[ DevOps ]]
-   - Infrastructure as Code (IaC)
-   - CI/CD
-   - Configuration Management
-   - Monitoring & logging
-   - Containerization and orchestration
-   - Security automation
-
 - [[ AI/ML ]]
-   - Deep learning frameworks
-   - Natural language processing (NLP)
-   - Computer vision
-   - Reinforcement learning
-   - Model deployment
-   - Data engineering
-   - Explainability and Bias in AI
-   - Optimization and hyperparameter tuning
-
-# Templates
-- [[ Template Page ]]
 
 # Orphan Pages
 - [[ Python Troubleshooting ]]
