@@ -40,7 +40,7 @@ Object-Oriented Programming (OOP) that includes topics such as objects, classes,
 - Threads (technical explanation/description)
 - I/O vs CPU
 - range()
-- Proper DevOps file structure and software skelaton
+- Proper DevOps file structure and software skeleton
 - Advanced string types and manipulation
 - Python quirks and troubleshooting
 - importing classes
