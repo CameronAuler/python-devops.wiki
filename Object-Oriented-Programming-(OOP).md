@@ -277,7 +277,7 @@ print(p4)  # (-2, -2)
 | `<<` | `__lshift__(self, other)` | Defines behavior for `self << other` (bitwise left shift). |
 | `>>` | `__rshift__(self, other)` | Defines behavior for `self >> other` (bitwise right shift). |
 | `&` | `__and__(self, other)` | Defines behavior for `self & other` (bitwise AND). |
-| `|` | `__or__(self, other)` | Defines behavior for `self | other` (bitwise OR). |
+| `\|` | `__or__(self, other)` | Defines behavior for `self | other` (bitwise OR). |
 | `^` | `__xor__(self, other)` | Defines behavior for `self ^ other` (bitwise XOR). |
 | `~` | `__invert__(self)` | Defines behavior for `~self` (bitwise NOT). |
 | `==` | `__eq__(self, other)` | Defines behavior for `self == other`. |
