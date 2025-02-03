@@ -1,6 +1,6 @@
 A Python repository specifically for teaching **SECURE** Python software development.
 
-#What is Python?
+# What is Python?
 Object-Oriented Programming (OOP) that includes topics such as objects, classes, encapsulation, abstraction modularity, memory management, inheritance, and polymorphism. Advanced Python language features like iterators, generators, lambdas, and comprehensions are also covered.
 
 # Table of Contents
@@ -31,6 +31,50 @@ Object-Oriented Programming (OOP) that includes topics such as objects, classes,
 | [[ Regular Expressions ]] | Pattern Matching with the re Module |
 | [[ DevOps ]] | Infrastructure as Code (IaC), CI/CD, Configuration Management, Monitoring & Logging, Containerization and Orchestration, Security Automation |
 | [[ AI/ML ]] | Deep Learning Frameworks, Natural Language Processing (NLP), Computer Vision, Reinforcement Learning, Model Deployment, Data Engineering, Explainability & Bias in AI, Optimization & Hyperparameter Tuning |
+
+# Topics to be added
+- Named Tuples
+- Using, creating, and working with APIs
+- Restful vs Restless APIs
+- installing pip
+- Threads (technical explanation/description)
+- I/O vs CPU
+- range()
+- Proper DevOps file structure and software skelaton
+- Advanced string types and manipulation
+- Python quirks and troubleshooting
+- importing classes
+- `__init__.py`
+- Naming conventions (classes: capital case, variables: lowercase with -)
+- publishing packages
+- data classes
+- attrs
+- Exporting python apps to .exe and .deb files
+- unit tests
+- enums/enumerate
+- directory traversal
+- structs
+- Subprocess
+- super()
+- runtime (definition, technical explanation)
+- Global Interpreter Lock (GIL)
+- ASCII
+- Attributes
+- runtime speed (async/await)
+- How the python compiler works
+- Secure python programming
+- algorithms
+- ReLu and Leaky ReLu
+- data standardization
+- the difference between arguments and parameters
+- GUI's
+- list comprehensions
+- monkey patching
+- race conditions (threading)
+- three-way handshake (networking)
+- advanced socket/network programming
+
+
 
 
 Resources
