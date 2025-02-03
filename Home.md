@@ -1,8 +1,5 @@
 A Python repository specifically for teaching **SECURE** Python software development.
 
-# What is Python?
-Object-Oriented Programming (OOP) that includes topics such as objects, classes, encapsulation, abstraction modularity, memory management, inheritance, and polymorphism. Advanced Python language features like iterators, generators, lambdas, and comprehensions are also covered.
-
 # Table of Contents
 | Topic | Sub-topics |
 | ----- | ---------- |
