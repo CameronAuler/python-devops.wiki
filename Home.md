@@ -40,4 +40,3 @@ Resources
 - [Python Tutorials](https://www.w3schools.com/python/default.asp)
 - [Python Programming Language](https://www.geeksforgeeks.org/python-programming-language/?ref=lbp)
 - [10 Python Shortcuts You Need To Know](https://www.youtube.com/watch?v=CssrFJGH_dU&t=529s)
-- [anthonywritescode](https://www.youtube.com/c/anthonywritescode)
