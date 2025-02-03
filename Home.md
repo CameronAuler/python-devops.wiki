@@ -3,7 +3,7 @@ A Python repository specifically for teaching **SECURE** Python software develop
 # Table of Contents
 | Topic | Sub-topics |
 | ----- | ---------- |
-| [[ Environment Configuration ]] | Windows, Mac, Linux |
+| [[ Environment Configuration ]] | Windows, Mac, Linux, Virtual Environments |
 | [[ Data Types & Variables ]] | Numbers, Strings, Boolean and NoneType, Type Conversion and Casting |
 | [[ Operators ]] | Arithmetic Operators, Comparison Operators, Logical Operators, Assignment Operators, Bitwise Operators |
 | [[ Control Flow ]] | Conditional Statements, Loops, Loop Control Statements |
