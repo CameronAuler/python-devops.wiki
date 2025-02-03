@@ -8,50 +8,11 @@ Object-Oriented Programming (OOP) that includes topics such as objects, classes,
 | ----- | ---------- |
 | [[ Environment Configuration ]] | Windows, Mac, Linux |
 | [[ Data Types & Variables ]] | Numbers, Strings, Boolean and NoneType, Type Conversion and Casting |
-
-Introduction & Environment Configuration
-- Environment Configuration
-
-Data Types & Variables
-- Numbers: Integers, floats, complex numbers
-- Strings: creation, manipulation, and methods
-- Booleans and NoneType
-- Type conversion and casting
-
-Operators
-- Arithmetic operators
-- Comparison operators
-- Logical operators
-- Assignment operators
-- Bitwise operators
-
-Control Flow
-- Conditional statements: if, elif, else
-- Loops: for and while loops
-- Loop control statements: break, continue, pass
-
-Data Structures
-- Lists: creation indexing, slicing, methods
-- Tuples: immutable sequences
-- Dictionaries: key-value pairs, methods
-- Sets: unique collections, operations
-
-Functions
-- Defining and calling functions
-- Function arguments: positional, keyword, default, arbitrary
-- Return values
-- Lambda functions
-- Scope and lifetime of variables
-
-Modules & Packages
-- Importing modules
-- Standard library overview
-- Creating & using packages
-
-File Handling
-- Reading from & writing to files
-- Working with file modes
-- Handling file exceptions
+| [[ Operators ]] | Arithmetic Operators, Comparison operators, Logical operators, Assignment operators, Bitwise operators |
+| [[ Control Flow ]] | Conditional statements, Loops, Loop control statements |
+| [[ Data Structures ]] | Lists, Tuples, Dictionaries, Sets |
+| [[ Functions ]] | Defining and calling functions, Function arguments, Return values, Lambda functions, Scope and lifetime of variables |
+| [[ Modules & Packages ]] | Importing modules, Standard library overview, Creating & using packages, File Handling, Reading from & writing to files, Working with file modes, Handling file exceptions |
 
 Exception Handling
 - Understanding exceptions
