@@ -1,5 +1,18 @@
 Metaprogramming is a technique where code modifies itself or manipulates classes dynamically at runtime. Python supports metaprogramming through metaclasses, dynamic class creation, and the `type()` function.
 
+## Table of Contents
+- [Metaprogramming](#metaprogramming)
+- [Metaclasses](#metaclasses)
+  - [How Classes Work](#how-classes-work)
+  - [Creating a Custom Metaclass](#creating-a-custom-metaclass)
+- [Dynamic Classes](#dynamic-classes)
+  - [Creating Classes at Runtime](#creating-classes-at-runtime)
+  - [Adding Methods Dynamically](#adding-methods-dynamically)
+- [Using `type()` for Introspection & Modification](#using-type-for-introspection--modification)
+  - [Checking Object Type](#checking-object-type)
+  - [Modifying an Existing Class](#modifying-an-existing-class)
+- [Combining Metaclasses & `type()`](#combining-metaclasses--type)
+
 # Metaclasses
 A metaclass is a class that defines the behavior of other classes. Normally, Python classes are created using `class`, but metaclasses allow modifying class creation dynamically. Classes in Python are instances of a metaclass (*default is `type`*).
 
