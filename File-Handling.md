@@ -1,3 +1,23 @@
+## Table of Contents
+- [File Modes](#file-modes)
+- [Opening a File](#opening-a-file)
+- [Reading a File](#reading-a-file)
+  - [Reading the Entire File](#reading-the-entire-file)
+  - [Reading Line by Line](#reading-line-by-line)
+  - [Reading a Specific Number of Characters](#reading-a-specific-number-of-characters)
+  - [Reading as a List of Lines](#reading-as-a-list-of-lines)
+- [Writing to a File](#writing-to-a-file)
+  - [Writing a New File](#writing-a-new-file)
+  - [Appending to an Existing File](#appending-to-an-existing-file)
+- [Working with File Modes](#working-with-file-modes)
+  - [`"r+"` Mode (*Read and Write*)](#r-mode-read-and-write)
+  - [`"w+"` Mode (*Write and Read*)](#w-mode-write-and-read)
+  - [`"a+"` Mode (*Append and Read*)](#a-mode-append-and-read)
+- [Handling File Exceptions](#handling-file-exceptions)
+  - [`File Not Found` Errors](#file-not-found-errors)
+  - [`Permission` Errors](#permission-errors)
+  - [Using finally to Ensure File Closure](#using-finally-to-ensure-file-closure)
+
 # File Modes
 | Mode Identifier | Mode Description |
 | --------------- | ---------------- |
