@@ -27,10 +27,6 @@
 - [[ File and Data Serialization ]]
 - [[ Regular Expressions ]]
 - [[ DevOps ]]
-
-# AI & ML
-- [[ AI/ML ]]
-
 - [[ GUI Development ]]
    - Tkinter
    - PyQt
@@ -56,6 +52,9 @@
    - Secure handling of secrets and environment variables
    - Static code analysis for security (e.g., Bandit)
    - Secure authentication and authorization practices
+
+# AI & ML
+- [[ AI/ML ]]
 
 # Orphan Pages
 - [[ Python Troubleshooting ]]
