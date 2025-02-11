@@ -1,5 +1,24 @@
-Table of Contents
-- [Python for Windows](#1. Installing Python on Windows)
+## Table of Contents
+- [Installing Python on Windows](#1-installing-python-on-windows)
+  - [Download the latest installer](#11-download-the-latest-installer)
+  - [Run the Installer](#12-run-the-installer)
+  - [Verify Installation](#13-verify-installation)
+- [Installing Python on MacOS](#2-installing-python-on-macos)
+  - [Download the latest installer](#21-download-the-latest-installer)
+  - [Open the DMG file and follow the installation prompts](#22-open-the-dmg-file-and-follow-the-installation-prompts)
+  - [Add Python to PATH if needed](#23-add-python-to-path-if-needed-most-installers-automatically-configure-your-path)
+  - [Using Homebrew (Recommended for Advanced Users)](#using-homebrew-recommended-for-advanced-users)
+    - [Install Homebrew](#1-install-homebrew)
+    - [Install Python via Homebrew](#2-install-python-via-homebrew)
+    - [Verify](#3-verify)
+- [Installing Python on Linux](#3-installing-python-on-linux)
+  - [Check the current version](#31-depending-on-your-distribution-python-may-already-be-installed-check-the-current-version)
+  - [Install Python via package manager](#32-if-not-installed-use-your-distros-package-manager)
+- [Virtual Environments (Recommended for Each Project)](#virtual-environments-recommended-for-each-project)
+  - [Create a virtual environment](#1-create-a-virtual-environment)
+  - [Activate the environment](#2-activate-the-environment)
+  - [Deactivate the environment](#3-deactivate-the-environment)
+
 
 # 1. Installing Python on Windows
 
