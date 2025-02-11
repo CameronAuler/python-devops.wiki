@@ -1,5 +1,31 @@
 Python is the most widely used language for Artificial Intelligence (AI) and Machine Learning (ML) due to its rich ecosystem of frameworks and libraries.
 
+## Table of Contents
+- [Deep Learning Frameworks](#deep-learning-frameworks)
+  - [Popular Deep Learning Frameworks](#popular-deep-learning-frameworks)
+  - [Creating a Simple Neural Network with TensorFlow/Keras](#creating-a-simple-neural-network-with-tensorflowkeras)
+- [Natural Language Processing (*NLP*)](#natural-language-processing-nlp)
+  - [Popular NLP Libraries](#popular-nlp-libraries)
+  - [Using spaCy for Named Entity Recognition (NER)](#using-spacy-for-named-entity-recognition-ner)
+- [Computer Vision](#computer-vision)
+  - [Popular Computer Vision Libraries](#popular-computer-vision-libraries)
+  - [Face Detection with OpenCV](#face-detection-with-opencv)
+- [Reinforcement Learning](#reinforcement-learning)
+  - [Popular Reinforcement Learning Libraries](#popular-reinforcement-learning-libraries)
+  - [Using Gym for Reinforcement Learning](#using-gym-for-reinforcement-learning)
+- [Model Deployment](#model-deployment)
+  - [Popular Model Deployment Tools](#popular-model-deployment-tools)
+  - [Deploying an AI Model with FastAPI](#deploying-an-ai-model-with-fastapi)
+- [Data Engineering](#data-engineering)
+  - [Popular Data Engineering Tools](#popular-data-engineering-tools)
+  - [Processing Large Datasets with Dask](#processing-large-datasets-with-dask)
+- [Explainability & Bias in AI](#explainability--bias-in-ai)
+  - [Tools for AI Explainability & Bias Detection](#tools-for-ai-explainability--bias-detection)
+  - [Using SHAP to Explain Model Predictions](#using-shap-to-explain-model-predictions)
+- [Optimization & Hyperparameter Tuning](#optimization--hyperparameter-tuning)
+  - [Popular Hyperparameter Tuning Tools](#popular-hyperparameter-tuning-tools)
+  - [Using Optuna for Tuning](#using-optuna-for-tuning)
+
 # Deep Learning Frameworks
 Deep learning frameworks provide tools for training, optimizing, and deploying neural networks.
 
