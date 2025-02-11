@@ -1,3 +1,14 @@
+## Table of Contents
+- [Iterators](#iterators)
+- [Creating Custom Iterators](#creating-custom-iterators)
+  - [Iterator Classes](#iterator-classes)
+- [Generators](#generators)
+  - [Generator Functions](#generator-functions)
+  - [Generator Vs. Regular Function](#generator-vs-regular-function)
+- [Generator Expressions (*Compact Syntax*)](#generator-expressions-compact-syntax)
+- [Infinite Generators](#infinite-generators)
+- [Combining Generators (`yield from`)](#combining-generators-yield-from)
+
 Generators and iterators allow efficient handling of large datasets by producing values on demand instead of storing them in memory. This is useful for working with large files, infinite sequences, and streaming data.
 
 # Iterators
