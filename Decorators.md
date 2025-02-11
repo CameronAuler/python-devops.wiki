@@ -1,3 +1,14 @@
+## Table of Contents
+- [Function Decorators](#function-decorators)
+  - [Basic Function Decorator](#basic-function-decorator)
+  - [Function Decorator with Arguments](#function-decorator-with-arguments)
+  - [Function Decorator with Parameters](#function-decorator-with-parameters)
+- [Class Decorators](#class-decorators)
+  - [Class as a Decorator](#class-as-a-decorator)
+  - [Using Class Decorators to Track Calls](#using-class-decorators-to-track-calls)
+- [`functools.wraps`](#functoolswraps)
+  - [Fixing the Metadata with `functools.wraps`](#fixing-the-metadata-with-functoolswraps)
+
 # Function Decorators
 A function decorator is a function that wraps another function to modify its behavior. It is applied using the `@decorator_name` syntax before a function definition and it is used for logging, enforcing access control, performance measurement, and more.
 
