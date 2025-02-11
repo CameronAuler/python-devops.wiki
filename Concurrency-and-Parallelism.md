@@ -1,5 +1,4 @@
 ## Table of Contents
-- [Concurrency and Parallelism](#concurrency-and-parallelism)
 - [Threading (*Concurrency with Shared Memory*)](#threading-concurrency-with-shared-memory)
   - [Creating and Running Threads](#creating-and-running-threads)
   - [Using Locks to Prevent Race Conditions](#using-locks-to-prevent-race-conditions)
