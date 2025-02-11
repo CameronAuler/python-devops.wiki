@@ -1,3 +1,17 @@
+## Table of Contents
+- [Collections Module](#collections-module)
+  - [`namedtuple` (*Immutable Lightweight Objects*)](#namedtuple-immutable-lightweight-objects)
+  - [`deque` (*Fast Append and Pop*)](#deque-fast-append-and-pop)
+  - [`Counter` (*Counting Elements in a Collection*)](#counter-counting-elements-in-a-collection)
+  - [`OrderedDict` (*Dictionary That Remembers Order*)](#ordereddict-dictionary-that-remembers-order)
+  - [`defaultdict` (*Dictionary with Default Values*)](#defaultdict-dictionary-with-default-values)
+- [Heap Queue (*`heapq` Module*)](#heap-queue-heapq-module)
+  - [Pushing and Popping from a Heap](#pushing-and-popping-from-a-heap)
+  - [Retrieving the `n`th Smallest or Largest Elements](#retrieving-the-nth-smallest-or-largest-elements)
+- [Binary Search (*`bisect` Module*)](#binary-search-bisect-module)
+  - [Using `bisect_left` & `bisect_right`](#using-bisect_left--bisect_right)
+  - [Inserting While Maintaining Order](#inserting-while-maintaining-order)
+
 # Collections Module
 The `collections` module provides optimized alternatives to Python’s built-in data structures.
 
