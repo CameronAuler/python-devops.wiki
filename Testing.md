@@ -1,7 +1,6 @@
 Testing is crucial in software development to ensure code correctness, reliability, and maintainability. Python provides a built-in `unittest` module for writing and organizing tests.
 
 ## Table of Contents
-- [Testing in Python](#testing-in-python)
 - [`unittest`](#unittest)
   - [Basic Unit Test](#basic-unit-test)
   - [`unittest` Assertions](#unittest-assertions)
