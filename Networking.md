@@ -1,3 +1,21 @@
+## Table of Contents
+- [Python Networking](#python-networking)
+- [Socket Programming](#socket-programming)
+  - [Creating a Basic TCP Server & Client](#creating-a-basic-tcp-server--client)
+    - [Server](#server)
+    - [Client](#client)
+  - [Creating a UDP Server & Client](#creating-a-udp-server--client)
+    - [Server](#server-1)
+    - [Client](#client-1)
+- [HTTP Requests (`requests`)](#http-requests-requests)
+  - [Installing the `requests` Module](#installing-the-requests-module)
+  - [`GET` Requests](#get-requests)
+  - [`POST` Requests](#post-requests)
+  - [Handling Request Headers & Parameters](#handling-request-headers--parameters)
+- [Basic Web Server](#basic-web-server)
+  - [Running a Simple HTTP Server](#running-a-simple-http-server)
+  - [Creating a Custom HTTP Server](#creating-a-custom-http-server)
+
 Python provides several libraries for network programming, including:
 - `socket` module for low-level networking.
 - `requests` module for making HTTP requests.
