@@ -1,3 +1,10 @@
+## Table of Contents
+- [Arithmetic Operators](#arithmetic-operators)
+- [Comparison Operators](#comparison-operators)
+- [Logical Operators](#logical-operators)
+- [Assignment Operators](#assignment-operators)
+- [Bitwise Operators](#bitwise-operators)
+
 # Arithmetic Operators
 | Operator | Description | Example | Output |
 | -------- | ----------- | ------- | ------ |
