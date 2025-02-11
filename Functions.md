@@ -1,3 +1,13 @@
+## Table of Contents
+- [Function Definition & Calling](#function-definition--calling)
+- [Function Arguments](#function-arguments)
+  - [Positional Arguments](#positional-arguments)
+  - [Keyword Arguments](#keyword-arguments)
+  - [Default Arguments](#default-arguments)
+  - [Arbitrary Arguments](#arbitrary-arguments)
+- [Return Values](#return-values)
+- [Lambda Function](#lambda-function)
+
 # Function Definition & Calling
 Functions are defined using the `def` keyword followed by the function name and parentheses.
 ```
