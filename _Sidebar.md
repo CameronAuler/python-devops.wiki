@@ -42,10 +42,6 @@
    - Struct module in Python
    - Defining and using C-style structs
    - Memory efficiency and struct packing
-- [[ Deep Learning: Activation Functions ]]
-   - ReLU and Leaky ReLU
-   - Sigmoid, Tanh, and Softmax
-   - Choosing the right activation function
 - [[ Secure Python Programming ]]
    - Best practices for writing secure Python code
    - Avoiding common security vulnerabilities (e.g., injection attacks, insecure imports)
@@ -55,6 +51,10 @@
 
 # AI & ML
 - [[ AI/ML ]]
+- [[ Deep Learning: Activation Functions ]]
+   - ReLU and Leaky ReLU
+   - Sigmoid, Tanh, and Softmax
+   - Choosing the right activation function
 
 # Orphan Pages
 - [[ Python Troubleshooting ]]
