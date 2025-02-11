@@ -1,5 +1,19 @@
 Testing is crucial in software development to ensure code correctness, reliability, and maintainability. Python provides a built-in `unittest` module for writing and organizing tests.
 
+## Table of Contents
+- [Testing in Python](#testing-in-python)
+- [`unittest`](#unittest)
+  - [Basic Unit Test](#basic-unit-test)
+  - [`unittest` Assertions](#unittest-assertions)
+  - [Using `setUp()` & `tearDown()`](#using-setup--teardown)
+- [Test Discovery & Organization](#test-discovery--organization)
+  - [Unit Test Directory Organization](#unit-test-directory-organization)
+  - [Running Tests with `unittest` Discovery](#running-tests-with-unittest-discovery)
+- [Mocking & Patching in Unit Tests](#mocking--patching-in-unit-tests)
+  - [`unittest.mock.Mock`](#unittestmockmock)
+  - [`patch()`](#patch)
+  - [Mocking Classes & Methods](#mocking-classes--methods)
+
 # `unitest`
 Unit testing involves testing individual functions or components in isolation. Python’s `unittest` module follows a structured approach with:
 - Test cases (`TestClass` with test methods)
