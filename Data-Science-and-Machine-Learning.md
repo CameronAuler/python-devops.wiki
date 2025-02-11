@@ -1,7 +1,6 @@
 Python is a leading language for data science and machine learning, offering powerful libraries for numerical computing, data manipulation, visualization, and machine learning algorithms.
 
 ## Table of Contents
-- [Data Science & Machine Learning with Python](#data-science--machine-learning-with-python)
 - [NumPy (*Numerical Computing*)](#numpy-numerical-computing)
   - [Installing NumPy](#installing-numpy)
   - [Creating NumPy Arrays](#creating-numpy-arrays)
