@@ -1,3 +1,16 @@
+## Table of Contents
+- [Concurrency and Parallelism](#concurrency-and-parallelism)
+- [Threading (*Concurrency with Shared Memory*)](#threading-concurrency-with-shared-memory)
+  - [Creating and Running Threads](#creating-and-running-threads)
+  - [Using Locks to Prevent Race Conditions](#using-locks-to-prevent-race-conditions)
+- [Multiprocessing (*True Parallelism*)](#multiprocessing-true-parallelism)
+  - [Running Processes in Parallel](#running-processes-in-parallel)
+  - [Sharing Data Between Processes](#sharing-data-between-processes)
+- [Asyncio (*Asynchronous Programming*)](#asyncio-asynchronous-programming)
+  - [Asynchronous Functions (`async` & `await`)](#asynchronous-functions-async--await)
+  - [Running Multiple Tasks Concurrently](#running-multiple-tasks-concurrently)
+  - [Asyncio with Threading](#asyncio-with-threading)
+
 Python provides multiple ways to handle concurrent and parallel execution using:
 - Threading (*for concurrency with shared memory*)
 - Multiprocessing (*for true parallel execution using multiple CPU cores*)
