@@ -1,5 +1,26 @@
 Python is widely used for web development, offering frameworks like Django (for large-scale applications) and Flask (for lightweight, flexible applications).
 
+## Table of Contents
+- [Web Frameworks (*Django & Flask*)](#web-frameworks-django--flask)
+  - [Django (*Full-Stack Web Framework*)](#django-full-stack-web-framework)
+    - [Installing Django](#installing-django)
+    - [Creating a Django project](#creating-a-django-project)
+  - [Flask (*Minimalist Web Framework*)](#flask-minimalist-web-framework)
+    - [Installing Flask](#installing-flask)
+    - [Creating a Flask App](#creating-a-flask-app)
+- [Building RESTful APIs](#building-restful-apis)
+  - [Flask REST API](#flask-rest-api)
+  - [Django REST API](#django-rest-api)
+    - [Installing DRF](#installing-drf)
+    - [Adding DRF to Django](#adding-drf-to-django)
+    - [Creating the Django REST API](#creating-the-django-rest-api)
+- [Template Rendering](#template-rendering)
+  - [Flask Template Rendering](#flask-template-rendering)
+    - [Project Structure](#project-structure)
+    - [Flask Template Example](#flask-template-example)
+  - [Django Template Rendering](#django-template-rendering)
+    - [Project Structure](#project-structure-1)
+    - [Django Template Example](#django-template-example)
 
 # Web Frameworks (*Django & Flask*)
 ### Django (*Full-Stack Web Framework*)
