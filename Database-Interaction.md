@@ -3,6 +3,30 @@ Python provides multiple ways to interact with databases, including:
 - MySQL & PostgreSQL (relational databases for production applications)
 - SQLAlchemy ORM (object-relational mapper for working with databases using Python objects)
 
+## Table of Contents
+- [Database Interaction in Python](#database-interaction-in-python)
+- [SQLite with the `sqlite3` Module](#sqlite-with-the-sqlite3-module)
+  - [Connecting to SQLite](#connecting-to-sqlite)
+  - [Creating a Table](#creating-a-table)
+  - [Inserting Data](#inserting-data)
+  - [Fetching Data](#fetching-data)
+  - [Updating & Deleting Data](#updating--deleting-data)
+  - [Closing the Connection](#closing-the-connection)
+- [Interfacing with MySQL and PostgreSQL](#interfacing-with-mysql-and-postgresql)
+  - [Installing Required Modules](#installing-required-modules)
+  - [Connecting to MySQL](#connecting-to-mysql)
+  - [Connecting to PostgreSQL](#connecting-to-postgresql)
+  - [Creating a Table (*MySQL/PostgreSQL*)](#creating-a-table-mysqlpostgresql)
+  - [Inserting & Fetching Data](#inserting--fetching-data)
+- [Using SQLAlchemy (Object-Relational Mapper)](#using-sqlalchemy-object-relational-mapper)
+  - [Installing SQLAlchemy](#installing-sqlalchemy)
+  - [Connecting to a Database](#connecting-to-a-database)
+  - [Defining a Model (*Table*)](#defining-a-model-table)
+  - [Creating Tables](#creating-tables)
+  - [Inserting Data](#inserting-data-1)
+  - [Querying Data](#querying-data)
+  - [Updating & Deleting Data](#updating--deleting-data-1)
+
 # SQLite with the `sqlite3` Module
 SQLite is a lightweight, serverless, self-contained database where data is stored in a single file (.db). Support for SQLite is built into Python via the sqlite3 module.
 
