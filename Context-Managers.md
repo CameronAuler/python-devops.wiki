@@ -1,3 +1,5 @@
+Context managers simplify resource management by ensuring that resources like files, database connections, and network sockets are properly opened and closed. They are typically used with the `with` statement, which ensures that cleanup (like closing a file) always happens, even if an error occurs.
+
 ## Table of Contents
 - [Context Managers](#context-managers)
 - [`with` Statement (*Built-in Context Managers*)](#with-statement-built-in-context-managers)
@@ -8,10 +10,6 @@
 - [`contextlib`](#contextlib)
   - [`contextlib.contextmanager` (*Simplified Context Manager*)](#contextlibcontextmanager-simplified-context-manager)
 - [Handling Context Manager Exceptions](#handling-context-manager-exceptions)
-
-Context managers simplify resource management by ensuring that resources like files, database connections, and network sockets are properly opened and closed.
-
-They are typically used with the `with` statement, which ensures that cleanup (like closing a file) always happens, even if an error occurs.
 
 # `with` Statement (*Built-in Context Managers*)
 The `with` statement ensures automatic cleanup of resources (files, database connections, etc.). It avoids manual close() calls, reducing the chance of resource leaks and handles exceptions gracefully.
