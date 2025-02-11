@@ -4,7 +4,6 @@ Python provides several libraries for network programming, including:
 - `http.server` module for building simple web servers.
 
 ## Table of Contents
-- [Python Networking](#python-networking)
 - [Socket Programming](#socket-programming)
   - [Creating a Basic TCP Server & Client](#creating-a-basic-tcp-server--client)
     - [Server](#server)
