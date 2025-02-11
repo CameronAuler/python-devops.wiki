@@ -1,7 +1,6 @@
 Data serialization allows storing and transferring structured data in formats like CSV, JSON, XML, and Pickle. This is essential for saving, sharing, and loading data in different applications.
 
 ## Table of Contents
-- [Data Serialization](#data-serialization)
 - [CSV Files](#csv-files)
   - [Reading CSV Files](#reading-csv-files)
   - [Writing CSV Files](#writing-csv-files)
