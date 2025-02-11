@@ -1,3 +1,16 @@
+## Table of Contents
+- [Conditional Statements](#conditional-statements)
+  - [`if` Statements](#if-statements)
+  - [`if-else` Statements](#if-else-statements)
+  - [`if-elif-else` Statement](#if-elif-else-statement)
+- [Loops](#loops)
+  - [`for` Loop](#for-loop)
+  - [`while` Loop](#while-loop)
+- [Loop Control Statements](#loop-control-statements)
+  - [`break`](#break)
+  - [`continue`](#continue)
+  - [`pass`](#pass)
+
 # Conditional Statements
 ### `if` Statements
 Executes a block of code if the condition is `True`.
