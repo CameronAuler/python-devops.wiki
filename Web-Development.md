@@ -1,5 +1,6 @@
 Python is widely used for web development, offering frameworks like Django (for large-scale applications) and Flask (for lightweight, flexible applications).
 
+
 # Web Frameworks (*Django & Flask*)
 ### Django (*Full-Stack Web Framework*)
 Django is mainly used for large-scale applications with built-in tools such as E-commerce platforms, CMS, social media applications. It offers built-in ORM, authentication, admin panel, and security and it follows the Model-View-Template (MVT) pattern.
