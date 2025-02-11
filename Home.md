@@ -66,8 +66,6 @@ A Python repository specifically for teaching **SECURE** Python software develop
 - Data Science and ML
    - algorithms
    - data standardization
-- functions
-   - the difference between arguments and parameters
 
 Resources
 - [Python Tutorials](https://www.w3schools.com/python/default.asp)
