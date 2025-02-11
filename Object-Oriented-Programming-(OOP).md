@@ -1,3 +1,25 @@
+## Table of Contents
+- [Object-Oriented Programming (OOP)](#object-oriented-programming-oop)
+- [Classes & Objects](#classes--objects)
+  - [Class Definition](#class-definition)
+- [Instance & Class Variables](#instance--class-variables)
+  - [Instance Variables](#instance-variables)
+  - [Class Variables](#class-variables)
+- [Methods: Instance, Class, & Static](#methods-instance-class--static)
+  - [Instance Methods](#instance-methods)
+  - [Class Methods](#class-methods)
+  - [Static Methods](#static-methods)
+- [Inheritance](#inheritance)
+  - [Single Inheritance](#single-inheritance)
+  - [Multiple Inheritance](#multiple-inheritance)
+- [Polymorphism](#polymorphism)
+- [Encapsulation](#encapsulation)
+  - [Private Attributes](#private-attributes)
+- [Magic Methods & Operator Overloading](#magic-methods--operator-overloading)
+  - [`__str__` & `__repr__` Methods](#__str__--__repr__-methods)
+  - [Operator Overloading](#operator-overloading)
+  - [Overload Operators](#overload-operators)
+
 Object-Oriented Programming (OOP) is a programming paradigm that organizes code using objects and classes. It promotes code reusability, modularity, and organization by modeling real-world entities as objects.
 
 # Classes & Objects
