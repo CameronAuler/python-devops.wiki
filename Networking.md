@@ -1,3 +1,8 @@
+Python provides several libraries for network programming, including:
+- `socket` module for low-level networking.
+- `requests` module for making HTTP requests.
+- `http.server` module for building simple web servers.
+
 ## Table of Contents
 - [Python Networking](#python-networking)
 - [Socket Programming](#socket-programming)
@@ -15,11 +20,6 @@
 - [Basic Web Server](#basic-web-server)
   - [Running a Simple HTTP Server](#running-a-simple-http-server)
   - [Creating a Custom HTTP Server](#creating-a-custom-http-server)
-
-Python provides several libraries for network programming, including:
-- `socket` module for low-level networking.
-- `requests` module for making HTTP requests.
-- `http.server` module for building simple web servers.
 
 # Socket Programming
 The `socket` module enables direct communication between computers over a network using TCP/IP or UDP protocols.
