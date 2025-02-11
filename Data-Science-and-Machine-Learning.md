@@ -1,5 +1,25 @@
 Python is a leading language for data science and machine learning, offering powerful libraries for numerical computing, data manipulation, visualization, and machine learning algorithms.
 
+## Table of Contents
+- [Data Science & Machine Learning with Python](#data-science--machine-learning-with-python)
+- [NumPy (*Numerical Computing*)](#numpy-numerical-computing)
+  - [Installing NumPy](#installing-numpy)
+  - [Creating NumPy Arrays](#creating-numpy-arrays)
+  - [NumPy Array Operations](#numpy-array-operations)
+- [Pandas (*Data Manipulation*)](#pandas-data-manipulation)
+  - [Installing Pandas](#installing-pandas)
+  - [Creating & Viewing a DataFrame](#creating--viewing-a-dataframe)
+  - [Loading & Saving Data](#loading--saving-data)
+  - [Filtering & Aggregating Data](#filtering--aggregating-data)
+- [Matplotlib & Seaborn (*Data Visualization*)](#matplotlib--seaborn-data-visualization)
+  - [Installing Matplotlib & Seaborn](#installing-matplotlib--seaborn)
+  - [Creating Basic Plots with Matplotlib](#creating-basic-plots-with-matplotlib)
+  - [Creating Statistical Plots with Seaborn](#creating-statistical-plots-with-seaborn)
+- [Scikit-learn (*Machine Learning*)](#scikit-learn-machine-learning)
+  - [Installing Scikit-learn](#installing-scikit-learn)
+  - [Training a Machine Learning Model (*Linear Regression*)](#training-a-machine-learning-model-linear-regression)
+  - [Evaluating Model Performance](#evaluating-model-performance)
+  - [Loading Prebuilt Datasets](#loading-prebuilt-datasets)
 
 # NumPy (*Numerical Computing*)
 NumPy (*Numerical Python*) provides efficient multi-dimensional arrays and mathematical operations. It is significantly faster than Python lists due to vectorization and optimized memory use.
