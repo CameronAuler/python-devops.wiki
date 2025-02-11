@@ -4,7 +4,6 @@ Python provides multiple ways to interact with databases, including:
 - SQLAlchemy ORM (object-relational mapper for working with databases using Python objects)
 
 ## Table of Contents
-- [Database Interaction in Python](#database-interaction-in-python)
 - [SQLite with the `sqlite3` Module](#sqlite-with-the-sqlite3-module)
   - [Connecting to SQLite](#connecting-to-sqlite)
   - [Creating a Table](#creating-a-table)
