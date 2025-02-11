@@ -23,6 +23,7 @@ Hello, World!
 
 # Function Arguments
 Python functions can accept various types of arguments including positional, keyword, default, and arbitrary arguments.
+
 *Note: Parameters are the variables listed in a function's definition. They act as placeholders for the values that the function will receive when it is called. Arguments are the actual values or variables passed to a function when it is invoked.*
 
 ### Positional Arguments
