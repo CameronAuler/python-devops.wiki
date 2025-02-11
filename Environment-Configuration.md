@@ -1,5 +1,5 @@
 Table of Contents
-- [Python for Windows] (#1. Installing Python on Windows)
+- [Python for Windows](#1. Installing Python on Windows)
 
 # 1. Installing Python on Windows
 
