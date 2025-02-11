@@ -1,3 +1,21 @@
+## Table of Contents
+- [Lists](#lists)
+  - [List Definition](#list-definition)
+  - [Indexing & Slicing](#indexing--slicing)
+  - [List Methods](#list-methods)
+- [Tuples](#tuples)
+  - [Tuple Definition](#tuple-definition)
+  - [Accessing Elements](#accessing-elements)
+  - [Immutability](#immutability)
+- [Dictionaries](#dictionaries)
+  - [Dictionary Definition](#dictionary-definition)
+  - [Accessing & Modifying](#accessing--modifying)
+  - [Dictionary Methods](#dictionary-methods)
+- [Sets](#sets)
+  - [Set Definition](#set-definition)
+  - [Set Operations](#set-operations)
+  - [Set Modification](#set-modification)
+
 # Lists
 A list is a mutable, ordered collection that allows duplicate elements.
 
