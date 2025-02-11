@@ -1,3 +1,29 @@
+## Table of Contents
+- [Importing Modules](#importing-modules)
+  - [Importing an Entire Module](#importing-an-entire-module)
+  - [Importing a Specific Function](#importing-a-specific-function)
+  - [Importing With Aliases](#importing-with-aliases)
+  - [Importing All Functions from a Module](#importing-all-functions-from-a-module-⚠-not-recommended)
+- [Creating & Using Packages](#creating--using-packages)
+  - [Project File Structure & Creating Packages](#project-file-structure--creating-packages)
+  - [Add Functions to Modules](#add-functions-to-modules)
+  - [Importing a Package](#importing-a-package)
+  - [Importing a Specific Function from a Package Module](#importing-a-specific-function-from-a-package-module)
+  - [Importing Sub-package Modules](#importing-sub-package-modules)
+  - [Importing Packages in Nested Directories](#importing-packages-in-nested-directories)
+- [Commonly Used Modules](#commonly-used-modules)
+  - [Mathematics & Scientific Computing](#mathematics--scientific-computing)
+  - [Date & Time Handling](#date--time-handling)
+  - [File Handling & Operating System Interaction](#file-handling--operating-system-interaction)
+  - [Data Serialization & Parsing](#data-serialization--parsing)
+  - [Networking & Internet Protocols](#networking--internet-protocols)
+  - [Text Processing & Regular Expressions](#text-processing--regular-expressions)
+  - [Concurrency & Parallelism](#concurrency--parallelism)
+  - [Debugging, Testing & Logging](#debugging-testing--logging)
+  - [Cryptography & Security](#cryptography--security)
+  - [Compression & File Archiving](#compression--file-archiving)
+  - [Miscellaneous Utilities](#miscellaneous-utilities)
+
 # Importing Modules
 A module is a Python file (`.py`) containing functions, classes, and variables, etc.
 
