@@ -1,7 +1,7 @@
 Regular expressions (regex) are used for pattern matching and text processing in Python. The `re` module provides powerful tools for searching, extracting, and replacing text using regex patterns.
 
 ## Table of Contents
-- [Regular Expressions (`re` Module)](#regular-expressions-re-module)
+- [Regular Expressions (`re` Module)](#re-module)
 - [Basic Pattern Matching](#basic-pattern-matching)
   - [`re.search()` (*Find First Match Anywhere*)](#research-find-first-match-anywhere)
   - [`re.match()` (*Match Only at the Beginning*)](#rematch-match-only-at-the-beginning)
