@@ -1,3 +1,26 @@
+## Table of Contents
+- [Variables](#variables)
+  - [Variable Naming Rules](#variable-naming-rules)
+  - [Multi-variable Assignment](#multi-variable-assignment)
+  - [Constants](#constants)
+  - [Variable Scope & Lifetime](#variable-scope--lifetime)
+- [Numbers](#numbers)
+  - [Integers (`int`)](#integers-int)
+  - [Floating-point numbers (`float`)](#floating-point-numbers-float)
+  - [Complex Numbers (`complex`)](#complex-numbers-complex)
+- [Strings](#strings)
+  - [String Definition](#string-definition)
+  - [String Concatenation & Repetition](#string-concatenation--repetition)
+  - [String Indexing & Slicing](#string-indexing--slicing)
+  - [String Methods](#string-methods)
+- [Booleans and NoneType](#booleans-and-nonetype)
+  - [Boolean (`bool`)](#boolean-bool)
+  - [NoneType (`None`)](#nonetype-none)
+- [Type Conversion & Casting](#type-conversion--casting)
+  - [Implicit Type Conversion (Automatic)](#implicit-type-conversion-automatic)
+  - [Explicit Type Conversion (Casting)](#explicit-type-conversion-casting)
+
+
 # Variables
 A named reference to a value stored in memory. Variables do not require explicit declaration and can store different data types. Python is dynamically typed, meaning you don’t need to declare the type of a variable—it’s inferred from the assigned value.
 ```
@@ -337,5 +360,3 @@ str_val = "456"
 int_val = int(str_val)
 print(int_val)  # Output: 456
 ```
-
-# Variables
