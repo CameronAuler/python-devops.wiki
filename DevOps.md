@@ -1,5 +1,26 @@
 DevOps combines development and operations to automate and streamline software delivery. Python is widely used in Infrastructure as Code (IaC), CI/CD, Configuration Management, Monitoring, Containerization, and Security Automation.
 
+## Table of Contents
+- [Infrastructure as Code (*IaC*)](#infrastructure-as-code-iac)
+  - [Popular IaC Tools](#popular-iac-tools)
+  - [Python with Terraform (`python-terraform`)](#python-with-terraform-python-terraform)
+- [CI/CD](#cicd)
+  - [Popular CI/CD Tools](#popular-cicd-tools)
+  - [Example GitHub Actions Workflow for Python CI/CD](#example-github-actions-workflow-for-python-cicd)
+- [Configuration Management](#configuration-management)
+  - [Popular Configuration Management Tools](#popular-configuration-management-tools)
+  - [Ansible for Python App Deployment](#ansible-for-python-app-deployment)
+- [Monitoring & Logging](#monitoring--logging)
+  - [Popular Monitoring & Logging Tools](#popular-monitoring--logging-tools)
+  - [Python `logging` Module](#python-logging-module)
+- [Containerization & Orchestration](#containerization--orchestration)
+  - [Popular Tools](#popular-tools)
+  - [Python Dockerfile](#python-dockerfile)
+- [Security Automation](#security-automation)
+  - [Popular Security Automation Tools](#popular-security-automation-tools)
+  - [Bandit for Security Analysis](#bandit-for-security-analysis)
+- [DevOps Tools Use Cases](#devops-tools-use-cases)
+
 # Infrastructure as Code (*IaC*)
 IaC automates infrastructure provisioning (*servers, databases, networks*) using code. It replaces manual setup with declarative or imperative scripts.
 
