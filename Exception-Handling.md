@@ -1,3 +1,17 @@
+## Table of Contents
+- [Try, Except, Else, and Finally Blocks](#try-except-else-and-finally-blocks)
+  - [`try-except` Block](#try-except-block)
+  - [Handling Multiple Exceptions](#handling-multiple-exceptions)
+  - [`else` Block](#else-block)
+  - [`finally` Block](#finally-block)
+- [Raising Exceptions](#raising-exceptions)
+  - [Raising a Built-in Exception](#raising-a-built-in-exception)
+  - [Using `raise` Inside a `try-except`](#using-raise-inside-a-try-except)
+- [Creating Custom Exceptions](#creating-custom-exceptions)
+  - [Defining a Custom Exception](#defining-a-custom-exception)
+  - [Using a Custom Exception](#using-a-custom-exception)
+- [Types of Exceptions (*Errors*)](#types-of-exceptions-errors)
+
 # Try, Except, Else, and Finally Blocks
 ### `try-except` Block
 Python provides the `try-except` block to catch and handle exceptions.
