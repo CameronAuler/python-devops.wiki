@@ -1,5 +1,24 @@
 Data serialization allows storing and transferring structured data in formats like CSV, JSON, XML, and Pickle. This is essential for saving, sharing, and loading data in different applications.
 
+## Table of Contents
+- [Data Serialization](#data-serialization)
+- [CSV Files](#csv-files)
+  - [Reading CSV Files](#reading-csv-files)
+  - [Writing CSV Files](#writing-csv-files)
+  - [Using CSV with Dictionaries](#using-csv-with-dictionaries)
+- [JSON Files](#json-files)
+  - [Reading JSON Files](#reading-json-files)
+  - [Writing JSON Files](#writing-json-files)
+  - [Converting Between JSON and Python Objects](#converting-between-json-and-python-objects)
+- [XML Files](#xml-files)
+  - [Parsing XML Data](#parsing-xml-data)
+  - [Writing XML Data](#writing-xml-data)
+- [`pickle` (*Object Serialization*)](#pickle-object-serialization)
+  - [Saving (*Pickling*) an Object](#saving-pickling-an-object)
+  - [Loading (*Unpickling*) an Object](#loading-unpickling-an-object)
+  - [Pickling a Custom Class Object](#pickling-a-custom-class-object)
+- [Data Format Use Cases](#data-format-use-cases)
+
 # CSV Files
 CSV (*Comma-Separated Values*) is a tabular format where values are separated by commas. It is used in spreadsheets, databases, and data exchanges.
 
