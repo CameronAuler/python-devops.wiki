@@ -27,7 +27,35 @@
 - [[ File and Data Serialization ]]
 - [[ Regular Expressions ]]
 - [[ DevOps ]]
+
+# AI & ML
 - [[ AI/ML ]]
+
+- [[ GUI Development ]]
+   - Tkinter
+   - PyQt
+   - Kivy
+   - PyGame (for game GUIs)
+   - Best practices for GUI programming
+- [[ Advanced Networking ]]
+   - Three-way handshake (TCP connection setup)
+   - Advanced socket programming
+   - Network security best practices
+   - Load balancing and scalability
+- [[ Data Structures: Structs ]]
+   - Struct module in Python
+   - Defining and using C-style structs
+   - Memory efficiency and struct packing
+- [[ Deep Learning: Activation Functions ]]
+   - ReLU and Leaky ReLU
+   - Sigmoid, Tanh, and Softmax
+   - Choosing the right activation function
+- [[ Secure Python Programming ]]
+   - Best practices for writing secure Python code
+   - Avoiding common security vulnerabilities (e.g., injection attacks, insecure imports)
+   - Secure handling of secrets and environment variables
+   - Static code analysis for security (e.g., Bandit)
+   - Secure authentication and authorization practices
 
 # Orphan Pages
 - [[ Python Troubleshooting ]]
