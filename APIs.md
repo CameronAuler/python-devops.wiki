@@ -1,7 +1,7 @@
 # RESTful vs RESTless APIs
 When designing APIs, it's essential to follow architectural principles that ensure scalability, maintainability, and efficiency. This is where the REST (Representational State Transfer) architecture comes in. However, not all APIs that claim to be "REST" fully adhere to REST principles—some are RESTful, while others are RESTless.
 
-1. What is a RESTful API?
+### What is a RESTful API?
 A RESTful API adheres to REST architectural constraints, meaning:
 
 - ✅ Uses correct HTTP methods for different operations:
@@ -71,14 +71,61 @@ urlpatterns = [
     path("users/<int:pk>/", UserDetailView.as_view(), name="user-detail"),
 ]
 ```
-- Now, we have a fully RESTful API with:
+- ✅ Now, we have a fully RESTful API with:
    - `GET /users/` → Fetch all users
    - `POST /users/` → Create a new user
    - `GET /users/123/` → Fetch a single user
    - `PUT/PATCH /users/123/` → Update user info
    - `DELETE /users/123/` → Remove a user
 
+### What is a RESTless API?
+A RESTless API does not fully follow REST principles, meaning:
 
+- ❌ Uses incorrect HTTP methods (e.g., using POST for data retrieval).
+- ❌ Uses action-based URLs instead of resource-based URLs:
+   - ❌ POST /getUserData instead of GET /users/123/
+   - ❌ POST /updateUser instead of PUT /users/123/
+- ❌ Not stateless – Some RESTless APIs rely on server-side sessions instead of passing authentication tokens.
+- ❌ Inconsistent data formats – Responses may not follow a standard like JSON, leading to compatibility issues.
+
+### Example: A RESTless API Using Flask
+```
+from flask import Flask, request, jsonify
+
+app = Flask(__name__)
+
+@app.route("/getUserData", methods=["POST"])  # ❌ Wrong: Should use GET instead of POST
+def get_user_data():
+    """Returns mock user data"""
+    return jsonify({"username": "JohnDoe", "email": "john@example.com"})
+
+@app.route("/updateUser", methods=["POST"])  # ❌ Wrong: Should use PUT or PATCH
+def update_user():
+    """Mock update user function"""
+    data = request.json
+    return jsonify({"message": "User updated", "updated_data": data})
+
+if __name__ == "__main__":
+    app.run()
+```
+Problems in this Flask API:
+- ❌ Uses POST for retrieving data instead of GET.
+- ❌ Uses POST for updating data instead of PUT/PATCH.
+- ❌ Uses action-based URLs (/getUserData and /updateUser) instead of resource-based URLs.
+
+### What This Should Look Like Instead (Proper RESTful API in Flask):
+```
+@app.route("/users/<int:user_id>", methods=["GET", "PUT"])
+def user(user_id):
+    if request.method == "GET":
+        return jsonify({"id": user_id, "username": "JohnDoe"})
+    if request.method == "PUT":
+        data = request.json
+        return jsonify({"message": "User updated", "updated_data": data})
+```
+✅ Now follows REST principles:
+- `GET /users/123/` → Fetch user
+- `PUT /users/123/` → Update user
 
 # Django REST (*RESTful*) API
 
