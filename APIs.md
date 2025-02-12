@@ -1,5 +1,9 @@
 # RESTful vs RESTless APIs
 When designing APIs, it's essential to follow architectural principles that ensure scalability, maintainability, and efficiency. This is where the REST (Representational State Transfer) architecture comes in. However, not all APIs that claim to be "REST" fully adhere to REST principles—some are RESTful, while others are RESTless.
+- ✅ Scalability: Follows industry standards and can handle high traffic.
+- ✅ Interoperability: Can be used by multiple clients (web, mobile, CLI).
+- ✅ Security: Uses proper authentication (JWT, OAuth, API keys).
+- ✅ Maintainability: Easier to update and extend without breaking compatibility.
 
 ### What is a RESTful API?
 A RESTful API adheres to REST architectural constraints, meaning:
