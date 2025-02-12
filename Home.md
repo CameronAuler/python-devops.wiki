@@ -72,3 +72,4 @@ A Python repository specifically for teaching **SECURE** Python software develop
 Resources
 - [Python Tutorials](https://www.w3schools.com/python/default.asp)
 - [Python Programming Language](https://www.geeksforgeeks.org/python-programming-language/?ref=lbp)
+- [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning?tab=readme-ov-file#python)
