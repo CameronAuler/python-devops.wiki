@@ -71,13 +71,14 @@ urlpatterns = [
     path("users/<int:pk>/", UserDetailView.as_view(), name="user-detail"),
 ]
 ```
-Now, we have a fully RESTful API with:
+- Now, we have a fully RESTful API with:
+   - `GET /users/` → Fetch all users
+   - `POST /users/` → Create a new user
+   - `GET /users/123/` → Fetch a single user
+   - `PUT/PATCH /users/123/` → Update user info
+   - `DELETE /users/123/` → Remove a user
 
-GET /users/ → Fetch all users
-POST /users/ → Create a new user
-GET /users/123/ → Fetch a single user
-PUT/PATCH /users/123/ → Update user info
-DELETE /users/123/ → Remove a user
+
 
 # Django REST (*RESTful*) API
 
