@@ -31,9 +31,6 @@ A Python repository specifically for teaching **SECURE** Python software develop
 
 
 # Topics that need to be added to an existing section
-- Web Dev
-   - Using, creating, and working with APIs
-   - Restful vs Restless APIs
 - Environment Configuration
    - installing pip
    - Python quirks and troubleshooting
