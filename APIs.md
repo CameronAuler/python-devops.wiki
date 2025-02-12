@@ -4,24 +4,19 @@ When designing APIs, it's essential to follow architectural principles that ensu
 1. What is a RESTful API?
 A RESTful API adheres to REST architectural constraints, meaning:
 
-✅ Uses correct HTTP methods for different operations:
-
-GET → Retrieve data
-POST → Create a new resource
-PUT/PATCH → Update an existing resource
-DELETE → Remove a resource
-✅ Uses resource-based URLs rather than action-based URLs:
-
-✅ GET /users/ (fetch all users)
-✅ GET /users/123/ (fetch a specific user)
-✅ POST /users/ (create a new user)
-✅ Stateless communication – Each request must contain all necessary information, and the server does not store client state between requests.
-
-✅ Follows client-server separation – The API and the client consuming it are independent, allowing different clients (web, mobile, CLI) to interact with the API without modifications.
-
-✅ Uses JSON (or XML) as the standard response format, ensuring interoperability.
-
-✅ Supports HATEOAS (Hypermedia as the Engine of Application State) – API responses include links to related resources for navigation.
+- ✅ Uses correct HTTP methods for different operations:
+   - `GET` → Retrieve data
+   - `POST` → Create a new resource
+   - `PUT/PATCH` → Update an existing resource
+   - `DELETE` → Remove a resource
+- ✅ Uses resource-based URLs rather than action-based URLs:
+   - ✅ `GET /users/` (fetch all users)
+   - ✅ `GET /users/123/` (fetch a specific user)
+   - ✅ `POST /users/` (create a new user)
+- ✅ Stateless communication – Each request must contain all necessary information, and the server does not store client state between requests.
+- ✅ Follows client-server separation – The API and the client consuming it are independent, allowing different clients (web, mobile, CLI) to interact with the API without modifications.
+- ✅ Uses JSON (or XML) as the standard response format, ensuring interoperability.
+- ✅ Supports HATEOAS (Hypermedia as the Engine of Application State) – API responses include links to related resources for navigation.
 
 ### RESTful API Example
 
