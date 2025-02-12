@@ -23,6 +23,7 @@
 - [[ Database Interaction ]]
 - [[ Testing ]]
 - [[ Web Development ]]
+- [[ APIs ]]
 - [[ Data Science and Machine Learning ]]
 - [[ File and Data Serialization ]]
 - [[ Regular Expressions ]]
