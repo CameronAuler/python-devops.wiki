@@ -67,6 +67,8 @@ A Python repository specifically for teaching **SECURE** Python software develop
    - algorithms
    - data standardization
 
+`pip freeze > requirements.txt`
+
 Resources
 - [Python Tutorials](https://www.w3schools.com/python/default.asp)
 - [Python Programming Language](https://www.geeksforgeeks.org/python-programming-language/?ref=lbp)
