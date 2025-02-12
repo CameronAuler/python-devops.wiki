@@ -55,8 +55,6 @@ A Python repository specifically for teaching **SECURE** Python software develop
    - Exporting Python apps to .exe and .deb files
 - File Handling
    - directory traversal
-- OOP
-   - ASCII
 - Metaprogramming
    - How the Python compiler works
    - monkey patching
