@@ -1,7 +1,7 @@
 ***This page will contain any troubleshooting information for Windows, Linux, and Mac.***
 
 
-## Mac
+# Mac Search PATH
 ### CLI
 To run a python program through the CLI of a Mac system you need to make sure that the shell search path contains `/usr/local/bin`.
 
