@@ -74,7 +74,8 @@ sudo pacman -S python python-pip
 #### 1. **Create a virtual environment**
 ```
 # For Python 3.x
-python3 -m venv myenv
+(Windows) python -m venv myenv
+(Mac/Linux) python3 -m venv myenv
 ```
 #### 2. **Activate the environment**
 - **Windows**
