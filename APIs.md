@@ -1,4 +1,88 @@
 # RESTful vs RESTless APIs
+When designing APIs, it's essential to follow architectural principles that ensure scalability, maintainability, and efficiency. This is where the REST (Representational State Transfer) architecture comes in. However, not all APIs that claim to be "REST" fully adhere to REST principles—some are RESTful, while others are RESTless.
+
+1. What is a RESTful API?
+A RESTful API adheres to REST architectural constraints, meaning:
+
+✅ Uses correct HTTP methods for different operations:
+
+GET → Retrieve data
+POST → Create a new resource
+PUT/PATCH → Update an existing resource
+DELETE → Remove a resource
+✅ Uses resource-based URLs rather than action-based URLs:
+
+✅ GET /users/ (fetch all users)
+✅ GET /users/123/ (fetch a specific user)
+✅ POST /users/ (create a new user)
+✅ Stateless communication – Each request must contain all necessary information, and the server does not store client state between requests.
+
+✅ Follows client-server separation – The API and the client consuming it are independent, allowing different clients (web, mobile, CLI) to interact with the API without modifications.
+
+✅ Uses JSON (or XML) as the standard response format, ensuring interoperability.
+
+✅ Supports HATEOAS (Hypermedia as the Engine of Application State) – API responses include links to related resources for navigation.
+
+### RESTful API Example
+
+#### Define the model (`model.py`)
+```
+from django.db import models
+
+class User(models.Model):
+    username = models.CharField(max_length=100, unique=True)
+    email = models.EmailField(unique=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.username
+```
+
+#### Create a Serializer (`serializers.py`)
+```
+from rest_framework import serializers
+from .models import User
+
+class UserSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = User
+        fields = "__all__"
+```
+
+#### Define API Views (`views.py`)
+```
+from rest_framework import generics
+from .models import User
+from .serializers import UserSerializer
+
+# Endpoint: GET /users/  | POST /users/
+class UserListCreateView(generics.ListCreateAPIView):
+    queryset = User.objects.all()
+    serializer_class = UserSerializer
+
+# Endpoint: GET /users/<id>/  | PUT/PATCH /users/<id>/  | DELETE /users/<id>/
+class UserDetailView(generics.RetrieveUpdateDestroyAPIView):
+    queryset = User.objects.all()
+    serializer_class = UserSerializer
+```
+
+#### Define URLs (`urls.py`)
+```
+from django.urls import path
+from .views import UserListCreateView, UserDetailView
+
+urlpatterns = [
+    path("users/", UserListCreateView.as_view(), name="user-list-create"),
+    path("users/<int:pk>/", UserDetailView.as_view(), name="user-detail"),
+]
+```
+Now, we have a fully RESTful API with:
+
+GET /users/ → Fetch all users
+POST /users/ → Create a new user
+GET /users/123/ → Fetch a single user
+PUT/PATCH /users/123/ → Update user info
+DELETE /users/123/ → Remove a user
 
 # Django REST (*RESTful*) API
 
