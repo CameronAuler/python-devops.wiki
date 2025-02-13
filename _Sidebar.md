@@ -27,6 +27,7 @@
 - [[ Data Science and Machine Learning ]]
 - [[ File and Data Serialization ]]
 - [[ Regular Expressions ]]
+- [[ ASCII ]]
 - [[ DevOps ]]
 - [[ GUI Development ]]
    - Tkinter
@@ -64,5 +65,4 @@
 - [[ Python Memory Management ]]
 - [[ Python Subprocess ]]
 - [[ Python Super() ]]
-- [[ ASCII ]]
 - [[ Runtime Speed ]]
