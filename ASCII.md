@@ -96,7 +96,7 @@ Includes letters, digits, punctuation, and special symbols. These are directly v
 - In 8-bit systems, ASCII characters are stored with the 8th bit (MSB) set to 0.
 - In modern Unicode (UTF-8), ASCII values remain unchanged for backward compatibility.
 
-### Example in Python
+### Python Example
 ```
 # Convert character to ASCII value
 print(ord('A'))  # Output: 65
@@ -104,3 +104,422 @@ print(ord('A'))  # Output: 65
 # Convert ASCII value to character
 print(chr(65))  # Output: 'A'
 ```
+
+# ASCII Table
+The following table contains the full ASCII character set (0–127), including control characters, printable characters, and their decimal, binary, hexadecimal, and character representations.
+```
+| Dec | Bin       | Hex  | Char | Description           |
+|-----|----------|------|------|-----------------------|
+| 0   | 0000000  | 0x00 | NUL  | Null                 |
+| 1   | 0000001  | 0x01 | SOH  | Start of Heading     |
+| 2   | 0000010  | 0x02 | STX  | Start of Text        |
+| 3   | 0000011  | 0x03 | ETX  | End of Text          |
+| 4   | 0000100  | 0x04 | EOT  | End of Transmission  |
+| 5   | 0000101  | 0x05 | ENQ  | Enquiry              |
+| 6   | 0000110  | 0x06 | ACK  | Acknowledge          |
+| 7   | 0000111  | 0x07 | BEL  | Bell (Beep)          |
+| 8   | 0001000  | 0x08 | BS   | Backspace            |
+| 9   | 0001001  | 0x09 | TAB  | Horizontal Tab       |
+| 10  | 0001010  | 0x0A | LF   | Line Feed (Newline)  |
+| 11  | 0001011  | 0x0B | VT   | Vertical Tab         |
+| 12  | 0001100  | 0x0C | FF   | Form Feed           |
+| 13  | 0001101  | 0x0D | CR   | Carriage Return      |
+| 14  | 0001110  | 0x0E | SO   | Shift Out            |
+| 15  | 0001111  | 0x0F | SI   | Shift In             |
+| 16  | 0010000  | 0x10 | DLE  | Data Link Escape     |
+| 17  | 0010001  | 0x11 | DC1  | Device Control 1     |
+| 18  | 0010010  | 0x12 | DC2  | Device Control 2     |
+| 19  | 0010011  | 0x13 | DC3  | Device Control 3     |
+| 20  | 0010100  | 0x14 | DC4  | Device Control 4     |
+| 21  | 0010101  | 0x15 | NAK  | Negative Acknowledge |
+| 22  | 0010110  | 0x16 | SYN  | Synchronous Idle     |
+| 23  | 0010111  | 0x17 | ETB  | End of Transmission Block |
+| 24  | 0011000  | 0x18 | CAN  | Cancel              |
+| 25  | 0011001  | 0x19 | EM   | End of Medium       |
+| 26  | 0011010  | 0x1A | SUB  | Substitute          |
+| 27  | 0011011  | 0x1B | ESC  | Escape              |
+| 28  | 0011100  | 0x1C | FS   | File Separator      |
+| 29  | 0011101  | 0x1D | GS   | Group Separator     |
+| 30  | 0011110  | 0x1E | RS   | Record Separator    |
+| 31  | 0011111  | 0x1F | US   | Unit Separator      |
+| 32  | 0100000  | 0x20 | (space) | Space             |
+| 33  | 0100001  | 0x21 | !    | Exclamation mark    |
+| 34  | 0100010  | 0x22 | "    | Double quote        |
+| 35  | 0100011  | 0x23 | #    | Hash                |
+| 36  | 0100100  | 0x24 | $    | Dollar sign         |
+| 37  | 0100101  | 0x25 | %    | Percent            |
+| 38  | 0100110  | 0x26 | &    | Ampersand          |
+| 39  | 0100111  | 0x27 | '    | Apostrophe         |
+| 40  | 0101000  | 0x28 | (    | Left parenthesis   |
+| 41  | 0101001  | 0x29 | )    | Right parenthesis  |
+| 42  | 0101010  | 0x2A | *    | Asterisk          |
+| 43  | 0101011  | 0x2B | +    | Plus sign         |
+| 44  | 0101100  | 0x2C | ,    | Comma             |
+| 45  | 0101101  | 0x2D | -    | Minus sign        |
+| 46  | 0101110  | 0x2E | .    | Period (Dot)      |
+| 47  | 0101111  | 0x2F | /    | Slash             |
+| 48  | 0110000  | 0x30 | 0    | Digit 0           |
+| 49  | 0110001  | 0x31 | 1    | Digit 1           |
+| 50  | 0110010  | 0x32 | 2    | Digit 2           |
+| ... | ...      | ...  | ...  | ...               |
+| 65  | 1000001  | 0x41 | A    | Uppercase A       |
+| 66  | 1000010  | 0x42 | B    | Uppercase B       |
+| 67  | 1000011  | 0x43 | C    | Uppercase C       |
+| ... | ...      | ...  | ...  | ...               |
+| 97  | 1100001  | 0x61 | a    | Lowercase a       |
+| 98  | 1100010  | 0x62 | b    | Lowercase b       |
+| 99  | 1100011  | 0x63 | c    | Lowercase c       |
+| ... | ...      | ...  | ...  | ...               |
+| 122 | 1111010  | 0x7A | z    | Lowercase z       |
+| 123 | 1111011  | 0x7B | {    | Left Brace        |
+| 124 | 1111100  | 0x7C | |    | Vertical Bar      |
+| 125 | 1111101  | 0x7D | }    | Right Brace       |
+| 126 | 1111110  | 0x7E | ~    | Tilde             |
+| 127 | 1111111  | 0x7F | DEL  | Delete            |
+```
+
+### Usage of ASCII Table
+- Control characters (0-31, 127) are used for text formatting, device control, and communication.
+- Printable characters (32-126) include letters, digits, punctuation, and symbols.
+- ASCII remains unchanged in UTF-8 for backward compatibility.
+
+### Python Example
+```
+# Convert a character to ASCII
+print(ord('A'))  # Output: 65
+
+# Convert ASCII to a character
+print(chr(65))  # Output: 'A'
+```
+
+# Extended ACII (*8 bit*)
+Extended ASCII is an 8-bit character encoding system that expands the original 7-bit ASCII (0-127) by adding an additional 128 characters (128-255). This allows for 256 unique characters, incorporating accented letters, symbols, and graphical characters used in different languages and operating systems.
+
+### Technical Characteristics
+- 8-bit encoding (0-255)
+- Backwards compatible with standard ASCII (0-127 remain unchanged)
+- Different variations exist based on specific character needs (e.g., ISO-8859-1, Windows-1252)
+- Supports international characters (French, German, Spanish, etc.)
+
+```
+| Decimal | Binary     | Hex  | Character | Description                      |
+|---------|-----------|------|-----------|----------------------------------|
+| 128     | 10000000  | 0x80 | Ç         | Latin Capital Letter C with Cedilla |
+| 129     | 10000001  | 0x81 | ü         | Latin Small Letter U with Diaeresis |
+| 130     | 10000010  | 0x82 | é         | Latin Small Letter E with Acute |
+| 131     | 10000011  | 0x83 | â         | Latin Small Letter A with Circumflex |
+| 132     | 10000100  | 0x84 | ä         | Latin Small Letter A with Diaeresis |
+| 133     | 10000101  | 0x85 | à         | Latin Small Letter A with Grave |
+| 134     | 10000110  | 0x86 | å         | Latin Small Letter A with Ring Above |
+| 135     | 10000111  | 0x87 | ç         | Latin Small Letter C with Cedilla |
+| 136     | 10001000  | 0x88 | ê         | Latin Small Letter E with Circumflex |
+| 137     | 10001001  | 0x89 | ë         | Latin Small Letter E with Diaeresis |
+| 138     | 10001010  | 0x8A | è         | Latin Small Letter E with Grave |
+| 139     | 10001011  | 0x8B | ï         | Latin Small Letter I with Diaeresis |
+| 140     | 10001100  | 0x8C | î         | Latin Small Letter I with Circumflex |
+| 141     | 10001101  | 0x8D | ì         | Latin Small Letter I with Grave |
+| 142     | 10001110  | 0x8E | Ä         | Latin Capital Letter A with Diaeresis |
+| 143     | 10001111  | 0x8F | Å         | Latin Capital Letter A with Ring Above |
+| ...     | ...       | ...  | ...       | ...                              |
+| 176     | 10110000  | 0xB0 | °         | Degree Symbol                     |
+| 177     | 10110001  | 0xB1 | ±         | Plus-Minus Symbol                 |
+| 178     | 10110010  | 0xB2 | ²         | Superscript 2                     |
+| 179     | 10110011  | 0xB3 | ³         | Superscript 3                     |
+| 180     | 10110100  | 0xB4 | ´         | Acute Accent                       |
+| ...     | ...       | ...  | ...       | ...                              |
+| 224     | 11100000  | 0xE0 | à         | Latin Small Letter A with Grave  |
+| 225     | 11100001  | 0xE1 | á         | Latin Small Letter A with Acute  |
+| 226     | 11100010  | 0xE2 | â         | Latin Small Letter A with Circumflex  |
+| 227     | 11100011  | 0xE3 | ã         | Latin Small Letter A with Tilde  |
+| 228     | 11100100  | 0xE4 | ä         | Latin Small Letter A with Diaeresis  |
+| 229     | 11100101  | 0xE5 | å         | Latin Small Letter A with Ring Above  |
+| 230     | 11100110  | 0xE6 | æ         | Latin Small Letter AE  |
+| 231     | 11100111  | 0xE7 | ç         | Latin Small Letter C with Cedilla  |
+| ...     | ...       | ...  | ...       | ...                              |
+| 255     | 11111111  | 0xFF | ÿ         | Latin Small Letter Y with Diaeresis |
+```
+
+### Extended ASCII Variants
+Because ASCII was originally only 7-bit, different 8-bit extended ASCII encodings were created. Some common variations include:
+
+#### 1. ISO-8859-1 (Latin-1):
+- Used in Western European languages
+- Standard in older Unix and Windows systems
+- Supports accented characters (é, ñ, ø, etc.)
+
+#### 2. Windows-1252:
+- Microsoft extension of ISO-8859-1
+- Includes additional symbols like € (Euro sign)
+- Used in legacy Windows applications
+
+#### 3. Code Page 437 (OEM-US):
+- Original IBM PC character set
+- Includes box-drawing characters and symbols
+
+#### 4. ISO-8859-15 (Latin-9):
+- Replacement for ISO-8859-1
+- Includes the Euro (€) sign and corrected French/Finish characters
+
+### Storage & Encoding in Systems
+- Legacy text encoding stored characters as single 8-bit bytes.
+- Modern systems use Unicode (UTF-8, UTF-16, UTF-32) but remain backward-compatible with ASCII.
+- Extended ASCII is NOT standardized—values above 127 vary by system and locale.
+
+### Python Example
+```
+# Encoding and decoding extended ASCII characters
+char = 'é'
+ascii_code = ord(char)
+print(ascii_code)  # Output: 233 (ISO-8859-1)
+
+# Convert ASCII code back to character
+print(chr(233))  # Output: 'é'
+```
+
+### Key Takeaways
+- Extended ASCII expands original ASCII to 8-bit (256 characters).
+- Different encoding systems define values above 127 differently.
+- Not all systems use the same extended ASCII characters.
+- Modern Unicode (UTF-8) supersedes extended ASCII but maintains compatibility.
+
+# ASCII Control Characters (0–31, 127)
+Control characters are non-printable ASCII characters (0–31, 127) used for text formatting, device communication, and control signaling. They were originally designed for teletypes, terminals, and network protocols.
+
+### Technical Characteristics
+- 7-bit encoding (0–31, 127)
+- Non-printable characters
+- Used for cursor movement, device control, and text formatting
+- Common in command-line interfaces, networking, and serial communication
+
+### Complete ASCII Control Character Table (0–31, 127)
+```
+| Dec  | Bin       | Hex  | Abbr | Name                        | Function                                  | Python Escape Sequence |
+|------|----------|------|------|-----------------------------|------------------------------------------|------------------------|
+| 0    | 0000000  | 0x00 | NUL  | Null                        | String terminator in C, no effect in text | `\x00`                |
+| 1    | 0000001  | 0x01 | SOH  | Start of Heading            | Marks the start of a message header      | `\x01`                |
+| 2    | 0000010  | 0x02 | STX  | Start of Text               | Marks the start of the message body      | `\x02`                |
+| 3    | 0000011  | 0x03 | ETX  | End of Text                 | Indicates end of a text transmission     | `\x03`                |
+| 4    | 0000100  | 0x04 | EOT  | End of Transmission         | Terminates a transmission session        | `\x04`                |
+| 5    | 0000101  | 0x05 | ENQ  | Enquiry                     | Requests a response from the receiver    | `\x05`                |
+| 6    | 0000110  | 0x06 | ACK  | Acknowledge                 | Confirms successful reception            | `\x06`                |
+| 7    | 0000111  | 0x07 | BEL  | Bell (Alert)                | Triggers an audible beep                 | `\a` or `\x07`        |
+| 8    | 0001000  | 0x08 | BS   | Backspace                   | Moves cursor one position back           | `\b` or `\x08`        |
+| 9    | 0001001  | 0x09 | TAB  | Horizontal Tab              | Moves cursor to the next tab stop        | `\t` or `\x09`        |
+| 10   | 0001010  | 0x0A | LF   | Line Feed (Newline)         | Moves cursor to the next line            | `\n` or `\x0A`        |
+| 11   | 0001011  | 0x0B | VT   | Vertical Tab                | Moves cursor vertically                  | `\v` or `\x0B`        |
+| 12   | 0001100  | 0x0C | FF   | Form Feed                   | Advances paper to a new page (printers)  | `\f` or `\x0C`        |
+| 13   | 0001101  | 0x0D | CR   | Carriage Return             | Moves cursor to the start of the line    | `\r` or `\x0D`        |
+| 14   | 0001110  | 0x0E | SO   | Shift Out                   | Switches to alternate character set      | `\x0E`                |
+| 15   | 0001111  | 0x0F | SI   | Shift In                    | Switches back to default character set   | `\x0F`                |
+| 16   | 0010000  | 0x10 | DLE  | Data Link Escape            | Marks start of a control sequence        | `\x10`                |
+| 17   | 0010001  | 0x11 | DC1  | Device Control 1 (XON)      | Resumes paused transmission              | `\x11`                |
+| 18   | 0010010  | 0x12 | DC2  | Device Control 2            | User-defined device control              | `\x12`                |
+| 19   | 0010011  | 0x13 | DC3  | Device Control 3 (XOFF)     | Pauses transmission                      | `\x13`                |
+| 20   | 0010100  | 0x14 | DC4  | Device Control 4            | User-defined device control              | `\x14`                |
+| 21   | 0010101  | 0x15 | NAK  | Negative Acknowledge        | Signals an error or failed reception     | `\x15`                |
+| 22   | 0010110  | 0x16 | SYN  | Synchronous Idle            | Synchronization signal for transmission  | `\x16`                |
+| 23   | 0010111  | 0x17 | ETB  | End of Transmission Block   | Signals end of a data block              | `\x17`                |
+| 24   | 0011000  | 0x18 | CAN  | Cancel                      | Cancels previous command                 | `\x18`                |
+| 25   | 0011001  | 0x19 | EM   | End of Medium               | Marks end of a storage medium            | `\x19`                |
+| 26   | 0011010  | 0x1A | SUB  | Substitute                  | Used as a placeholder for corrupt data   | `\x1A`                |
+| 27   | 0011011  | 0x1B | ESC  | Escape                      | Starts an escape sequence (ANSI codes)   | `\x1B`                |
+| 28   | 0011100  | 0x1C | FS   | File Separator              | Separates data within a file             | `\x1C`                |
+| 29   | 0011101  | 0x1D | GS   | Group Separator             | Separates groups of data                 | `\x1D`                |
+| 30   | 0011110  | 0x1E | RS   | Record Separator            | Separates records in a database          | `\x1E`                |
+| 31   | 0011111  | 0x1F | US   | Unit Separator              | Separates units of data                  | `\x1F`                |
+| 127  | 1111111  | 0x7F | DEL  | Delete                      | Erases previous character (historical)   | `\x7F`                |
+```
+
+### Python Example
+```
+print("Hello\bWorld!")  # Uses backspace (\b) to remove 'o'
+print("Column1\tColumn2")  # Uses tab (\t) for spacing
+print("New\nLine")  # Uses newline (\n) for line break
+print("\033[1;31mRed Text\033[0m")  # Uses escape (\x1B) for terminal color formatting
+```
+
+### Key Takeaways
+- Control characters (0–31, 127) are non-printable ASCII characters used for device control, formatting, and communication.
+- Python provides escape sequences for common control characters.
+- ANSI escape sequences (ESC, \x1B) are widely used for terminal manipulation.
+- Many control characters originated from teletype machines but are still relevant in networking and text processing.
+
+# ASCII in Programming
+ASCII is fundamental in programming for text encoding, data transmission, and character manipulation. It ensures cross-platform compatibility and serves as the basis for modern encodings like UTF-8.
+
+### Key Uses of ASCII in Programming
+- String Manipulation – Converting between characters and their ASCII values.
+- Text Encoding & Decoding – Handling different character sets.
+- Data Transmission & Protocols – Used in network communication (HTTP, SMTP).
+- Terminal Control – ANSI escape codes for color, cursor movement, and formatting.
+- File Handling – Processing text-based file formats (CSV, TXT, JSON).
+- Low-Level Operations – Character arithmetic, bitwise operations.
+
+### 1. Character Conversion
+Python provides built-in functions for converting between characters and ASCII values.
+```
+# Convert character to ASCII
+print(ord('A'))  # Output: 65
+
+# Convert ASCII value to character
+print(chr(65))  # Output: 'A'
+
+# Convert lowercase to uppercase using ASCII arithmetic
+print(chr(ord('a') - 32))  # Output: 'A'
+
+# Convert uppercase to lowercase
+print(chr(ord('G') + 32))  # Output: 'g'
+
+# Convert entire string to ASCII values
+ascii_values = [ord(char) for char in "Python"]
+print(ascii_values)  # Output: [80, 121, 116, 104, 111, 110]
+
+# Convert ASCII values back to string
+char_string = ''.join(chr(num) for num in ascii_values)
+print(char_string)  # Output: Python
+```
+
+### 2. String Processing (*Uppercase-lowercase Conversion*)
+```
+text = "Hello, World!"
+
+# Convert to uppercase using ASCII
+uppercase_text = ''.join(chr(ord(char) - 32) if 'a' <= char <= 'z' else char for char in text)
+print(uppercase_text)  # Output: HELLO, WORLD!
+
+# Convert to lowercase using ASCII
+lowercase_text = ''.join(chr(ord(char) + 32) if 'A' <= char <= 'Z' else char for char in text)
+print(lowercase_text)  # Output: hello, world!
+```
+
+#### Filtering for ASCII Characters:
+```
+text = "Python3 is cool! 😎"
+
+# Keep only ASCII characters
+ascii_only = ''.join(char for char in text if ord(char) < 128)
+print(ascii_only)  # Output: Python3 is cool!
+```
+
+### 3. ASCII in Networking & Data Transmission
+```
+import socket
+
+host = "example.com"
+port = 80
+
+# ASCII-encoded HTTP request
+request = "GET / HTTP/1.1\r\nHost: example.com\r\n\r\n"
+
+# Open a socket connection
+with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+    s.connect((host, port))
+    s.sendall(request.encode('ascii'))  # Send as ASCII
+    response = s.recv(1024).decode('ascii')  # Receive and decode as ASCII
+
+print(response)
+```
+
+### 4. ASCII in Terminal Control (*ANSI Escape Sequences*)
+#### Formatting:
+```
+# Print colored text using ASCII Escape Sequences
+print("\033[1;31mThis is red text\033[0m")
+print("\033[1;32mThis is green text\033[0m")
+print("\033[1;33mThis is yellow text\033[0m")
+print("\033[1;34mThis is blue text\033[0m")
+
+# Clearing the screen using ASCII ESC sequence
+print("\033c")  # Resets the terminal
+```
+
+#### Moving Cursor:
+```
+import time
+
+print("This will be overwritten", end="\r")
+time.sleep(2)  # Wait for 2 seconds
+print("New text after overwrite")
+```
+
+### 5. ASCII-Based File Processing
+#### Writing and reading ASCII Files:
+```
+# Writing an ASCII text file
+with open("ascii_example.txt", "w", encoding="ascii") as file:
+    file.write("Hello, ASCII!\nThis is a test file.")
+
+# Reading an ASCII text file
+with open("ascii_example.txt", "r", encoding="ascii") as file:
+    content = file.read()
+    print(content)  # Output: Hello, ASCII!\nThis is a test file.
+```
+
+#### Checking for Non-ASCII Characters:
+```
+# Check if a file contains non-ASCII characters
+with open("ascii_example.txt", "r", encoding="utf-8") as file:
+    content = file.read()
+    contains_non_ascii = any(ord(char) > 127 for char in content)
+    print("Contains non-ASCII characters:", contains_non_ascii)
+```
+
+### 6. ASCII in Cryptography & Encoding
+#### Base64 Encoding (ASCII Compatible):
+```
+import base64
+
+# Encode a string in Base64 (ASCII-safe)
+text = "Hello, ASCII!"
+encoded_text = base64.b64encode(text.encode('ascii'))
+print(encoded_text)  # Output: b'SGVsbG8sIEFTQ0lJIQ=='
+
+# Decode Base64
+decoded_text = base64.b64decode(encoded_text).decode('ascii')
+print(decoded_text)  # Output: Hello, ASCII!
+```
+
+#### Hex Encoding ASCII Characters:
+```
+# Convert string to hex representation
+hex_encoded = ' '.join(hex(ord(char)) for char in "ASCII")
+print(hex_encoded)  # Output: 0x41 0x53 0x43 0x49 0x49
+
+# Convert hex back to string
+hex_decoded = ''.join(chr(int(hex_code, 16)) for hex_code in hex_encoded.split())
+print(hex_decoded)  # Output: ASCII
+```
+
+### 7. ASCII in Bitwise Operations
+#### Checking If a Character is Uppercase Using Bitwise AND:
+```
+def is_uppercase(char):
+    return not (ord(char) & 32) if 'A' <= char <= 'Z' else False
+
+print(is_uppercase('A'))  # Output: True
+print(is_uppercase('a'))  # Output: False
+```
+
+#### Bitwise Character Manipulation:
+```
+# Convert uppercase to lowercase using bitwise OR
+lower = chr(ord('A') | 32)  
+print(lower)  # Output: 'a'
+
+# Convert lowercase to uppercase using bitwise AND
+upper = chr(ord('a') & ~32)
+print(upper)  # Output: 'A'
+
+# Toggle case using XOR
+toggle_case = lambda char: chr(ord(char) ^ 32) if 'A' <= char <= 'Z' or 'a' <= char <= 'z' else char
+
+print(toggle_case('a'))  # Output: 'A'
+print(toggle_case('Z'))  # Output: 'z'
+```
+
+### Key Takeaways
+- Python provides built-in ASCII handling via ord(), chr(), and string operations.
+- ASCII arithmetic allows case conversion and character manipulation efficiently.
+- ANSI escape sequences enable advanced terminal formatting.
+- ASCII-based networking ensures compatibility in HTTP, SMTP, and other protocols.
+- Bitwise operations provide efficient ASCII character processing.
